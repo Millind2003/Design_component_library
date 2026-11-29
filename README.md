@@ -32,6 +32,10 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | **Pallet** | `/pallet` | Hero, Animated Reveal Sections, Badge Grids, Community CTA |
 | **Planhat** | `/planhat` | SaaS Hero, Feature Showcase Rows, Newsletter Signup Form, Enterprise CTA |
 | **LearnLab (Gamification)** | `/learn` | Duolingo-style Sidebar, Gamified Stats Bar, Lesson Path with Units, Quiz Engine, Mascot, Right Rail Widgets |
+| **NOON WORLD (Shopify DTC)** | `/noon` (+ `/noon/collections/all`, `/noon/products/[handle]`, `/noon/pages/science`, `/noon/pages/herbal-index`, `/noon/pages/faq`) | Marquee Banner + Mask-Icon Header, Glass Mobile Drawer, Full-bleed Hero + Trust Marquee, Product Tiles, Big Statements, Scroll-Reveal, Editorial Shop Grid (fitted rows), PDP (crossfade Gallery, Subscribe/Single Purchase Form, Best-For Accordion, Quote Cards, rAF Ingredient Marquee), Flip-Card Herbal Index, FAQ, Store Locator shell, 3-step Newsletter Modal, Empty Bag Drawer, Dual Footer |
+| **Crosswalk (legal + tech consultancy)** | `/crosswalk` | Stripe-mask Page Reveal, Sticky Blueprint Hero (22-piece machine assembly), Scroll-scrubbed Char/Word Reveals, 300vh Pinned Quote with Staircase Stripe Wipes, Rotating Value Graphics, Alternating Services Grid, Team Grid + Slide-in Profile Cards, 600vw Horizontal Story Slider, Scanning-mask Machine Drawing, Full-height Contact Footer, Cookie Banner |
+| **Leome & Partners (law firm)** | `/leome` | Preloader + Staggered Hero Entrance, Sticky Hero with Scroll-Scale, Full-screen Parallax Panels, Clip-path Fullscreen Nav + Char-roll Links, Staggered Expertise Tiles with Hover Reveal, Cursor-follow Bubble over Insight Cards, Fit-to-width Footer Wordmark |
+| **CURA Climate (cement decarbonization)** | `/cura` | Preloader (4-layer wordmark drop + rolling % counter), Timed Hero Entrance (orange panel rise, h1 line stagger, nav drop), Bracket-corner Buttons, Vertical Rail Grid (difference blend), Sticky Statement Swap (word-masked scrub), 250vh Pinned Video Scrub (scale .4→1.3 + darken + copy fade) over a Giant Marquee, Fade Feature Slider with Rising Headline + Bar Pagination, Partner Cards with Hover Photo/Logo Swap, Plus-mark Divider, Alternating 1fr/.65fr Press Rows with Parallax Images, Rock-flanked CTA Panel, Footer with Staggered 4-layer Wordmark |
 
 ---
 
@@ -90,6 +94,10 @@ in one app without colliding:
 | `ph-` | Planhat |
 | `pl-` | Pallet |
 | `sc-` | Sculpt |
+| `nw-` | NOON WORLD |
+| `lm-` | Leome & Partners |
+| `cw-` | Crosswalk |
+| `cu-` | CURA Climate |
 
 Sculpt also ships its own utility layer (`.sc-container`, `.sc-h1`…`.sc-h3`,
 `.sc-text-*`, `.sc-eyebrow`, `.sc-btn`, `.sc-marquee-y`), so most Sculpt
@@ -107,3 +115,12 @@ components only need `globals.css` plus their own file.
 - Both suites use Webflow's breakpoints (992 / 768 / 480) via Tailwind
   arbitrary variants rather than the default scale. Note Tailwind v4 compiles
   `max-[N]` to *below* N, so a `max-width: 991px` rule is written `max-[992px]:`.
+- **CURA Climate** scales the root font-size with the viewport while its page
+  is mounted (`:root:has(.cu-root)`, the Webflow fluid-rem recipe), so its
+  rem-based utilities track the live site 1:1. Body is Geist from Google Fonts
+  (as on the live site); the proprietary PP Frama display face is substituted
+  with Outfit. All motion is CSS keyframes (load timeline) plus a `--p`
+  scroll-progress variable (`ScrollProgress`, with a `sticky` mode that measures
+  the scrub range of a pinned child) — no GSAP/Lenis/Swiper. The hero loop video
+  is a Vimeo progressive MP4 whose signed URL expires; re-run the download script
+  if `public/sites/cura/loop.mp4` is missing.
