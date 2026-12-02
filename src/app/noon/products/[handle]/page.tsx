@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { NoonShell } from "@/components/sites/noon/NoonShell";
-import { ProductPage } from "@/components/sites/noon/product/ProductPage";
-import { productHandles, products } from "@/components/sites/noon/data";
+import { NoonShell } from "@/components/sites/saas-products/noon/NoonShell";
+import { ProductPage } from "@/components/sites/saas-products/noon/product/ProductPage";
+import { productHandles, products } from "@/components/sites/saas-products/noon/data";
 
 type Params = { handle: string };
 

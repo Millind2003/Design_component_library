@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { Hero } from "@/components/sites/sculpt/Hero";
-import { About } from "@/components/sites/sculpt/About";
-import { SpeakerRail } from "@/components/sites/sculpt/SpeakerRail";
-import { Agenda } from "@/components/sites/sculpt/Agenda";
-import { BuildingBlocks } from "@/components/sites/sculpt/BuildingBlocks";
-import { WhyAttend } from "@/components/sites/sculpt/WhyAttend";
-import { Tickets } from "@/components/sites/sculpt/Tickets";
-import { Faq } from "@/components/sites/sculpt/Faq";
-import { Sponsors } from "@/components/sites/sculpt/Sponsors";
-import { CountdownCta } from "@/components/sites/sculpt/CountdownCta";
-import { Footer } from "@/components/sites/sculpt/Footer";
-import { lastYear, speakers } from "@/components/sites/sculpt/data";
+import { Hero } from "@/components/sites/saas-products/sculpt/Hero";
+import { About } from "@/components/sites/saas-products/sculpt/About";
+import { SpeakerRail } from "@/components/sites/saas-products/sculpt/SpeakerRail";
+import { Agenda } from "@/components/sites/saas-products/sculpt/Agenda";
+import { BuildingBlocks } from "@/components/sites/saas-products/sculpt/BuildingBlocks";
+import { WhyAttend } from "@/components/sites/saas-products/sculpt/WhyAttend";
+import { Tickets } from "@/components/sites/saas-products/sculpt/Tickets";
+import { Faq } from "@/components/sites/saas-products/sculpt/Faq";
+import { Sponsors } from "@/components/sites/saas-products/sculpt/Sponsors";
+import { CountdownCta } from "@/components/sites/saas-products/sculpt/CountdownCta";
+import { Footer } from "@/components/sites/saas-products/sculpt/Footer";
+import { lastYear, speakers } from "@/components/sites/saas-products/sculpt/data";
 
 export const metadata: Metadata = {
   title: "Sculpt: The GTM conference by Clay",

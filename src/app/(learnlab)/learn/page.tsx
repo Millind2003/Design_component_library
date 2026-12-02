@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { LessonPath } from "@/components/sites/learn-lab/LessonPath";
-import { RightRail } from "@/components/sites/learn-lab/RightRail";
-import { PageBody } from "@/components/sites/learn-lab/ui";
+import { LessonPath } from "@/components/sites/saas-products/learn-lab/LessonPath";
+import { RightRail } from "@/components/sites/saas-products/learn-lab/RightRail";
+import { PageBody } from "@/components/sites/saas-products/learn-lab/ui";
 
 export const metadata: Metadata = {
   title: "Duolingo — Learn",

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ScrollbarWidth } from "@/components/sites/minerva/ScrollbarWidth";
+import { ScrollbarWidth } from "@/components/sites/saas-products/minerva/ScrollbarWidth";
 
 export const metadata: Metadata = {
   title: "Minerva | AI for marketing leaders",

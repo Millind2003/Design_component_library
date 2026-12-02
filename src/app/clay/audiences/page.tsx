@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import { Nav } from "@/components/sites/clay/Nav";
-import { Footer } from "@/components/sites/clay/Closing";
-import { AnnouncementBar } from "@/components/sites/clay/marketing/AnnouncementBar";
-import { LogoWall } from "@/components/sites/clay/marketing/LogoWall";
-import { AudiencesHero } from "@/components/sites/clay/audiences/AudiencesHero";
-import { FeaturedCustomer } from "@/components/sites/clay/audiences/FeaturedCustomer";
-import { Capabilities } from "@/components/sites/clay/audiences/Capabilities";
-import { UseCases } from "@/components/sites/clay/audiences/UseCases";
-import { Integrations } from "@/components/sites/clay/audiences/Integrations";
-import { ClayUniversity } from "@/components/sites/clay/audiences/ClayUniversity";
-import { logoWallEyebrow } from "@/components/sites/clay/audiences/data";
+import { Nav } from "@/components/sites/saas-products/clay/Nav";
+import { Footer } from "@/components/sites/saas-products/clay/Closing";
+import { AnnouncementBar } from "@/components/sites/saas-products/clay/marketing/AnnouncementBar";
+import { LogoWall } from "@/components/sites/saas-products/clay/marketing/LogoWall";
+import { AudiencesHero } from "@/components/sites/saas-products/clay/audiences/AudiencesHero";
+import { FeaturedCustomer } from "@/components/sites/saas-products/clay/audiences/FeaturedCustomer";
+import { Capabilities } from "@/components/sites/saas-products/clay/audiences/Capabilities";
+import { UseCases } from "@/components/sites/saas-products/clay/audiences/UseCases";
+import { Integrations } from "@/components/sites/saas-products/clay/audiences/Integrations";
+import { ClayUniversity } from "@/components/sites/saas-products/clay/audiences/ClayUniversity";
+import { logoWallEyebrow } from "@/components/sites/saas-products/clay/audiences/data";
 
 export const metadata: Metadata = {
   title: "Audiences, Centralize your GTM data | Clay.com",

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Nav } from "@/components/sites/clay/Nav";
-import { Footer } from "@/components/sites/clay/Closing";
-import { AnnouncementBar } from "@/components/sites/clay/marketing/AnnouncementBar";
-import { ClaygentHero } from "@/components/sites/clay/claygent/ClaygentHero";
-import { Features } from "@/components/sites/clay/claygent/Features";
-import { RunsCounter } from "@/components/sites/clay/claygent/RunsCounter";
-import { Steps } from "@/components/sites/clay/claygent/Steps";
-import { CustomerQuotes } from "@/components/sites/clay/claygent/CustomerQuotes";
-import { Faqs } from "@/components/sites/clay/claygent/Faqs";
+import { Nav } from "@/components/sites/saas-products/clay/Nav";
+import { Footer } from "@/components/sites/saas-products/clay/Closing";
+import { AnnouncementBar } from "@/components/sites/saas-products/clay/marketing/AnnouncementBar";
+import { ClaygentHero } from "@/components/sites/saas-products/clay/claygent/ClaygentHero";
+import { Features } from "@/components/sites/saas-products/clay/claygent/Features";
+import { RunsCounter } from "@/components/sites/saas-products/clay/claygent/RunsCounter";
+import { Steps } from "@/components/sites/saas-products/clay/claygent/Steps";
+import { CustomerQuotes } from "@/components/sites/saas-products/clay/claygent/CustomerQuotes";
+import { Faqs } from "@/components/sites/saas-products/clay/claygent/Faqs";
 
 export const metadata: Metadata = {
   title: "Claygent — AI Agents for GTM | Clay.com",

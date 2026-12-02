@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { cura } from "@/components/sites/cura/data";
-import { Nav } from "@/components/sites/cura/Nav";
-import { Hero, Preloader } from "@/components/sites/cura/Hero";
-import { About, Blogs, Cta, Features, Footer, Loop, Partners } from "@/components/sites/cura/Sections";
-import { Divider } from "@/components/sites/cura/primitives";
+import { cura } from "@/components/sites/saas-products/cura/data";
+import { Nav } from "@/components/sites/saas-products/cura/Nav";
+import { Hero, Preloader } from "@/components/sites/saas-products/cura/Hero";
+import { About, Blogs, Cta, Features, Footer, Loop, Partners } from "@/components/sites/saas-products/cura/Sections";
+import { Divider } from "@/components/sites/saas-products/cura/primitives";
 
 export const metadata: Metadata = {
   title: "Decarbonized Cement Technology | CURA Climate",

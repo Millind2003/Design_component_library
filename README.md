@@ -22,6 +22,17 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🎨 Component Collections & Previews
 
+### Video Conference & Collaborative Workspaces
+
+| Collection | Preview Route | Key Components |
+| :--- | :--- | :--- |
+| **Webex (Unified App & Meetings)** | `/webex` (`?screen=meetings\|collapsed\|join\|schedule\|messaging\|calls\|teams\|settings\|search\|ai`) | Momentum Dark Shell (`TopHeader` + `StatusBanner` + Collapsible `Sidebar` Rail), `MeetingsView` (PMR Copy, Expanded/Collapsed Action Strip, Onboarding Cards), `JoinModal`, 2-Col `ScheduleView` (Unified Web Scheduler MFE), Split-Pane `MessagingView` + Rich Composer, `CallsView` Dialer, `TeamsView`, Full-Viewport `SettingsView`, `SearchView`, Docked `AiSidecar` |
+| **Google Meet (GM3 Workspace)** | `/meet` (`?screen=meetings\|calls\|new-menu\|joining-info\|calendar\|support\|settings-audio\|settings-video\|settings-history\|settings-general\|settings-records\|mobile-drawer\|room\|room-muted\|room-details\|room-people\|room-chat\|room-tools\|post-call\|notes\|notes-active\|notes-settings\|notes-save`) | Fixed `MeetHeader` (Code/Join Pill, `New` Dropdown, `In-person notes` Pill, Support `?` Menu), Desktop `MeetRail` + `MobileDrawer`, Sticky `AgendaHeader` + `CalendarPopover`, Google One `PromoBanner`, `MeetingsEmptyState`, `JoiningInfoModal`, `CallsView` History Cards + `⋮` Menu, 5-Tab `SettingsModal`, Dark `MeetingRoomView` (Split Mic/Cam Controls, `"Your meeting's ready"` Card, Reactions Bar, `⋮` Call Options, Details/People/Chat/Tools Side Panels, Ask Gemini), `PostCallView`, `InPersonNotesView` (Waveform, Settings, Save Modal) |
+| **Lark (Superapp & VC Meeting Room)** | `/lark` (`?screen=messenger\|messenger-chat\|edit-filter\|chat-settings\|meetings\|prejoin\|room\|room-details\|room-participants\|room-chat\|room-settings\|calendar\|docs\|drive\|templates\|contacts\|tasks\|search`) | Universe Design Framed Shell (`NotificationBanner` `#194294` + `LarkRail` `#465069`), `MessengerView` (Collapsible Filter Column, Chats List, `"Your every idea sparkles"`, `Lark Solution Consultant - AI Agent` + Composer, `Edit filter` Modal, Chat `Settings` Drawer), `MeetingsLandingView` + `PreJoin` Card, Dark `MeetingRoomView` (`Meeting Details` + `Network` Popovers, `Layout` Switcher, Reactions & Burst Stickers, Mic/Cam `^` Popovers, `Participants` & `Chat` `400px` Sidebars, 3-Tab `SettingsModal` with Effects Virtual Backgrounds & Call Statistics), Light `CalendarView`, Light `DocsView` + `TemplatesModal`, `ContactsView`, `TasksView`, `Ctrl+K` `GlobalSearchModal` |
+| **Zoom Workplace & CTA Suite** | `/zoom` (`?screen=home\|join\|schedule\|pmi-settings\|chat\|calendar\|contacts\|settings\|search\|upgrade\|checkout\|prejoin\|room\|room-participants\|room-chat\|room-host-tools\|room-settings\|hub\|recordings\|summaries\|scheduler\|canvas\|whiteboard\|clips\|tasks\|mynotes`) | Light `ZoomHeader` (Discover Products Mega-Menu, Pricing, History, `Ctrl+K` Search, Upgrade, Activity Drawer, Profile Menu) + `ZoomRail` + Mobile Drawer, `HomeView` (`4:40 PM`, `#ff742e` `New meeting` + PMI Submenu & `PmiSettingsView`, `#0e71eb` `JoinMeetingModal`, `Schedule` Inline Composer, Cyber Week `CheckoutCartModal`, `UpgradePricingModal`, `PreJoinPromptModal`), Dark `MeetingRoomView` (Info/Encryption/AI Bar, `Unmute`/`Video`, `Participants`, `Chat`, `React` Bursts, `Share`, `Host tools`, `Show Captions`, 6-Tab `Settings`), Plus `Hub`/`Recordings`/`Summaries`/`Scheduler`/`Canvas`/`Whiteboard`/`Clips`/`Tasks`/`My Notes` (Split AI Companion) |
+
+### SaaS Product & Brand References
+
 | Collection | Preview Route | Key Components |
 | :--- | :--- | :--- |
 | **Companion Energy** | `/` | Hero, Navbar, Platform Showcase, Benefits, Testimonials, Automation, How It Works, Final CTA, Footer |
@@ -47,34 +58,50 @@ D:\Design_component_library/
 │   ├── app/                    # Next.js routes & showcase pages
 │   │   ├── (learnlab)/         # Gamified app pages (learn, quests, shop, etc.)
 │   │   ├── clay/               # Clay clone page & layout (+ clay-for-marketing)
+│   │   ├── lark/               # Lark Superapp & VC Meeting Room
+│   │   ├── meet/               # Google Meet (GM3 Workspace, Room & In-person notes)
 │   │   ├── minerva/            # Minerva page & layout
 │   │   ├── pallet/             # Pallet page & layout
 │   │   ├── planhat/            # Planhat page & layout
 │   │   ├── sculpt/             # Sculpt conference page
+│   │   ├── webex/              # Webex Unified App & Meetings
+│   │   ├── zoom/               # Zoom Workplace & CTA suite
 │   │   ├── globals.css         # OKLCH color tokens, typography & animations
 │   │   ├── layout.tsx          # Root font definitions & styling
 │   │   └── page.tsx            # Main showcase home (Companion Energy)
 │   ├── components/
-│   │   ├── sites/              # Modular site-specific component suites
-│   │   │   ├── clay/           # 10 Clay components & data
-│   │   │   │   └── marketing/  # 7 Clay-for-Marketing components & data
-│   │   │   ├── companion-energy/# 12 Companion Energy components
-│   │   │   ├── learn-lab/      # 9 Gamification components & icons
-│   │   │   ├── minerva/        # 13 Minerva components & utilities
-│   │   │   ├── pallet/         # 6 Pallet components & hooks
-│   │   │   └── planhat/        # 6 Planhat components & forms
+│   │   ├── sites/              # Categorized modular site suites
+│   │   │   ├── video-conference/
+│   │   │   │   ├── lark/       # Lark Superapp & VC Room suite
+│   │   │   │   ├── meet/       # Google Meet GM3 Workspace suite
+│   │   │   │   ├── webex/      # Webex Momentum Dark suite
+│   │   │   │   └── zoom/       # Zoom Workplace & CTA suite
+│   │   │   └── saas-products/
+│   │   │       ├── clay/       # Clay (+ marketing, blog, livestreams, audiences)
+│   │   │       ├── companion-energy/
+│   │   │       ├── crosswalk/
+│   │   │       ├── cura/
+│   │   │       ├── learn-lab/
+│   │   │       ├── leome/
+│   │   │       ├── minerva/
+│   │   │       ├── noon/
+│   │   │       ├── pallet/
+│   │   │       ├── planhat/
+│   │   │       └── sculpt/
 │   │   └── ui/                 # Base UI primitives (button, etc.)
 │   └── lib/
 │       └── utils.ts            # 'cn' class merging helper
+├── docs/
+│   └── research/               # Inspection notes & token inventories
 └── public/
-    └── sites/                  # High-res images, SVGs, logos, posters & videos
+    └── sites/                  # High-res images, SVGs, fonts, posters & videos
 ```
 
 ---
 
 ## 🧩 How to Reuse Components in New Projects
 
-1. **Grab the Component:** Copy the component file (e.g. `src/components/sites/clay/Hero.tsx`) into your new project.
+1. **Grab the Component:** Copy the component file (e.g. `src/components/sites/saas-products/clay/Hero.tsx` or `src/components/sites/video-conference/zoom/MeetingRoomView.tsx`) into your new project.
 2. **Grab Assets:** If the component references `/sites/<name>/...`, copy the matching assets from `public/sites/<name>/` into your new project's `public/` folder.
 3. **Styles & Tokens:** Check `src/app/globals.css` for any required OKLCH color variables or utility classes used by the component.
 4. **Utility:** Ensure you have the `cn()` helper from `src/lib/utils.ts`.
@@ -98,6 +125,10 @@ in one app without colliding:
 | `lm-` | Leome & Partners |
 | `cw-` | Crosswalk |
 | `cu-` | CURA Climate |
+| `wx-` | Webex (Video Conference) |
+| `gm-` | Google Meet (Video Conference) |
+| `lk-` | Lark (Video Conference) |
+| `zm-` | Zoom Workplace (Video Conference) |
 
 Sculpt also ships its own utility layer (`.sc-container`, `.sc-h1`…`.sc-h3`,
 `.sc-text-*`, `.sc-eyebrow`, `.sc-btn`, `.sc-marquee-y`), so most Sculpt

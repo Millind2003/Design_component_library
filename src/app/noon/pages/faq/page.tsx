@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { NoonShell } from "@/components/sites/noon/NoonShell";
-import { FaqPage } from "@/components/sites/noon/FaqPage";
-import { faqPage } from "@/components/sites/noon/data";
+import { NoonShell } from "@/components/sites/saas-products/noon/NoonShell";
+import { FaqPage } from "@/components/sites/saas-products/noon/FaqPage";
+import { faqPage } from "@/components/sites/saas-products/noon/data";
 
 export const metadata: Metadata = {
   title: "FAQ | NOON WORLD",

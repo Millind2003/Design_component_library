@@ -4,6 +4,30 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@font-face {
+  font-family: "RobotoMedium";
+  src: url("/sites/lark/fonts/Roboto-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AlmadenSans";
+  src: url("/sites/zoom/fonts/AlmadenSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AlmadenSans";
+  src: url("/sites/zoom/fonts/AlmadenSans-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -136,6 +160,85 @@
   --color-pl-clay: var(--pl-clay);
   --font-pl-sans: var(--font-ph-sans-brand), "Helvetica Neue", Arial, sans-serif;
   --font-pl-mono: var(--font-mv-mono-brand), ui-monospace, monospace;
+  /* web.webex.com Momentum dark theme tokens (wx- prefix) */
+  --color-wx-shell: var(--wx-bg-shell);
+  --color-wx-canvas: var(--wx-bg-canvas);
+  --color-wx-secondary: var(--wx-bg-secondary);
+  --color-wx-tertiary: var(--wx-bg-tertiary);
+  --color-wx-quaternary: var(--wx-bg-quaternary);
+  --color-wx-text-primary: var(--wx-text-primary);
+  --color-wx-text-secondary: var(--wx-text-secondary);
+  --color-wx-text-disabled: var(--wx-text-disabled);
+  --color-wx-text-accent: var(--wx-text-accent);
+  --color-wx-join: var(--wx-join);
+  --color-wx-join-hover: var(--wx-join-hover);
+  --color-wx-accent: var(--wx-accent);
+  --color-wx-accent-hover: var(--wx-accent-hover);
+  --color-wx-mint: var(--wx-accent-mint);
+  --color-wx-purple: var(--wx-accent-purple);
+  --color-wx-border-button: var(--wx-border-button);
+  --color-wx-border-subtle: var(--wx-border-subtle);
+  --font-wx-sans: "Momentum", Inter, Arial, "Helvetica Neue", Helvetica, sans-serif;
+  /* meet.google.com GM3 tokens (gm- prefix) */
+  --color-gm-bg: var(--gm-bg);
+  --color-gm-surface-low: var(--gm-surface-low);
+  --color-gm-surface: var(--gm-surface);
+  --color-gm-surface-high: var(--gm-surface-high);
+  --color-gm-surface-highest: var(--gm-surface-highest);
+  --color-gm-ink: var(--gm-ink);
+  --color-gm-ink-muted: var(--gm-ink-muted);
+  --color-gm-outline: var(--gm-outline);
+  --color-gm-outline-variant: var(--gm-outline-variant);
+  --color-gm-primary: var(--gm-primary);
+  --color-gm-secondary-container: var(--gm-secondary-container);
+  --color-gm-on-secondary-container: var(--gm-on-secondary-container);
+  --color-gm-tertiary-container: var(--gm-tertiary-container);
+  --color-gm-on-tertiary-container: var(--gm-on-tertiary-container);
+  --color-gm-ai-pill: var(--gm-ai-pill);
+  --color-gm-error: var(--gm-error);
+  --font-gm-sans: "Google Sans", "Google Sans Text", Roboto, Helvetica, Arial, sans-serif;
+  /* larksuite.com Universe Design tokens (lk- prefix) */
+  --color-lk-rail: var(--lk-rail-bg);
+  --color-lk-banner: var(--lk-banner-bg);
+  --color-lk-bg-base: var(--lk-bg-base);
+  --color-lk-bg-content: var(--lk-bg-content);
+  --color-lk-bg-body: var(--lk-bg-body);
+  --color-lk-bg-subnav: var(--lk-bg-subnav);
+  --color-lk-bg-header: var(--lk-bg-header);
+  --color-lk-bg-float: var(--lk-bg-float);
+  --color-lk-bg-filler: var(--lk-bg-filler);
+  --color-lk-border: var(--lk-border);
+  --color-lk-text-title: var(--lk-text-title);
+  --color-lk-text-secondary: var(--lk-text-secondary);
+  --color-lk-text-muted: var(--lk-text-muted);
+  --color-lk-primary: var(--lk-primary);
+  --color-lk-primary-text: var(--lk-primary-text);
+  --color-lk-bot: var(--lk-bot-bg);
+  --color-lk-danger: var(--lk-danger);
+  --color-lk-success: var(--lk-success);
+  --color-lk-vc-tile: var(--lk-vc-tile-bg);
+  --font-lk-sans: "RobotoMedium", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  /* zoom.us Prism & Web Client tokens (zm- prefix) */
+  --color-zm-bg-default: var(--zm-bg-default);
+  --color-zm-bg-neutral: var(--zm-bg-neutral);
+  --color-zm-bg-darker: var(--zm-bg-darker);
+  --color-zm-bg-subtler: var(--zm-bg-subtler);
+  --color-zm-primary: var(--zm-primary);
+  --color-zm-action-blue: var(--zm-action-blue);
+  --color-zm-action-orange: var(--zm-action-orange);
+  --color-zm-primary-hover: var(--zm-primary-hover);
+  --color-zm-toggle-selected: var(--zm-toggle-selected);
+  --color-zm-text-stronger: var(--zm-text-stronger);
+  --color-zm-text-strong: var(--zm-text-strong);
+  --color-zm-text-neutral: var(--zm-text-neutral);
+  --color-zm-border-subtle: var(--zm-border-subtle);
+  --color-zm-border-input: var(--zm-border-input);
+  --color-zm-danger: var(--zm-danger);
+  --color-zm-success: var(--zm-success);
+  --color-zm-dark-bg: var(--zm-dark-bg);
+  --color-zm-dark-surface: var(--zm-dark-surface);
+  --color-zm-room-bg: var(--zm-room-bg);
+  --font-zm-sans: "AlmadenSans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -3114,4 +3217,297 @@
     .cu-hero-bottom-in, .cu-hero-line, .cu-nav-in, .cu-hero-copy-in, .cu-marquee { animation: none; opacity: 1; transform: none; }
     .cu-reveal .cu-word > span, .cu-fade, .cu-footer-logo { transition: none; opacity: 1; transform: none; }
   }
+}
+
+/* ── web.webex.com (wx-) ───────────────────────────────────────────────── */
+@font-face {
+  font-family: "Momentum";
+  font-style: normal;
+  font-weight: 1 1000;
+  font-display: swap;
+  font-feature-settings: "ss02" on;
+  src: url("/sites/webex/fonts/Inter.var.woff2") format("woff2");
+}
+
+:root {
+  --wx-bg-shell: #000000;
+  --wx-bg-canvas: #0f0f0f;
+  --wx-bg-secondary: #1a1a1a;
+  --wx-bg-tertiary: #262626;
+  --wx-bg-quaternary: #3b3b3b;
+  --wx-bg-glass: #ffffff1c;
+  --wx-gradient-primary: linear-gradient(180deg, #1a1a1a, #0f0f0f);
+  --wx-gradient-secondary: linear-gradient(180deg, #262626, #0f0f0f);
+  --wx-gradient-divider: linear-gradient(90deg, #ffffff00, #ffffff33 22.4%, #ffffff33 72.4%, #ffffff00);
+  --wx-text-primary: #fffffff2;
+  --wx-text-secondary: #ffffffb3;
+  --wx-text-disabled: #ffffff66;
+  --wx-text-inverted: #000000f2;
+  --wx-text-accent: #64b4fa;
+  --wx-accent-mint: #30c9b0;
+  --wx-accent-purple: #f294f1;
+  --wx-join: #1d805f;
+  --wx-join-hover: #185e46;
+  --wx-join-pressed: #134231;
+  --wx-accent: #1170cf;
+  --wx-accent-hover: #0353a8;
+  --wx-btn-primary: #fffffff2;
+  --wx-btn-primary-hover: #ffffffcc;
+  --wx-nav-active: #ffffff33;
+  --wx-btn-ghost-hover: #ffffff12;
+  --wx-border-button: #ffffff80;
+  --wx-border-subtle: #ffffff33;
+  --wx-focus-ring: #64b4fa;
+  --wx-alert-info-bg: #0a274a;
+  --wx-alert-warn-bg: #36220c;
+  --wx-alert-warn: #f2990a;
+  --wx-avatar-default: #545454;
+  --wx-elevation-2: 0 6px 24px rgba(0, 0, 0, 0.25);
+}
+
+.wx-root {
+  color-scheme: dark;
+  font-family: var(--font-wx-sans);
+  background-color: var(--wx-bg-shell);
+  color: var(--wx-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wx-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.wx-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.wx-scroll::-webkit-scrollbar-thumb {
+  background: #ffffff40;
+  border-radius: 9999px;
+}
+
+.wx-scroll::-webkit-scrollbar-thumb:hover {
+  background: #ffffff66;
+}
+
+/* ── meet.google.com (gm-) ─────────────────────────────────────────────── */
+@font-face {
+  font-family: "Google Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/sites/meet/fonts/GoogleSans.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/sites/meet/fonts/Roboto.woff2") format("woff2");
+}
+
+:root {
+  --gm-bg: #ffffff;
+  --gm-surface-low: #f8fafd;
+  --gm-surface: #f0f4f9;
+  --gm-surface-high: #e9eef6;
+  --gm-surface-highest: #dde3ea;
+  --gm-ink: #1f1f1f;
+  --gm-ink-muted: #444746;
+  --gm-outline: #747775;
+  --gm-outline-variant: #c4c7c5;
+  --gm-primary: #0b57d0;
+  --gm-secondary-container: #c2e7ff;
+  --gm-on-secondary-container: #004a77;
+  --gm-tertiary-container: #c4eed0;
+  --gm-on-tertiary-container: #0f5223;
+  --gm-ai-pill: #bbe2ff;
+  --gm-error: #b3261e;
+  --gm-settings-active-bg: #e8f0fe;
+  --gm-settings-active-ink: #1967d2;
+  --gm-dark-bg: #131314;
+  --gm-dark-surface: #1e1f20;
+  --gm-dark-surface-high: #282a2c;
+  --gm-dark-surface-highest: #333537;
+  --gm-panel-bg: #202124;
+  --gm-dark-ink: #e3e3e3;
+  --gm-dark-ink-muted: #c4c7c5;
+  --gm-dark-primary: #a8c7fa;
+  --gm-dark-on-primary: #062e6f;
+  --gm-dark-muted-bg: #601410;
+  --gm-dark-muted-fg: #f9dedc;
+  --gm-danger: #db372d;
+  --gm-shadow-dialog: 0 1px 3px 0 rgba(60, 64, 67, 0.3), 0 4px 8px 3px rgba(60, 64, 67, 0.15);
+  --gm-shadow-menu: 0 2px 6px 2px rgba(60, 64, 67, 0.15), 0 1px 2px 0 rgba(60, 64, 67, 0.3);
+}
+
+.gm-root {
+  font-family: var(--font-gm-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Lark Suite Universe Design & VC Tokens ── */
+:root {
+  --lk-rail-bg: #465069;
+  --lk-banner-bg: #194294;
+  --lk-bg-base: #0a0a0a;
+  --lk-bg-content: #121212;
+  --lk-bg-body: #1a1a1a;
+  --lk-bg-subnav: #262626;
+  --lk-bg-header: #222222;
+  --lk-bg-float: #292929;
+  --lk-bg-filler: #373737;
+  --lk-border: #434343;
+  --lk-border-subtle: rgba(235, 235, 235, 0.1);
+  --lk-text-title: #ebebeb;
+  --lk-text-secondary: #a6a6a6;
+  --lk-text-muted: #757575;
+  --lk-primary: #3370eb;
+  --lk-primary-hover: #2860d8;
+  --lk-primary-text: #4c88ff;
+  --lk-fill-selected: rgba(76, 136, 255, 0.15);
+  --lk-fill-active: rgba(76, 136, 255, 0.22);
+  --lk-bot-bg: #fcd456;
+  --lk-danger: #d14642;
+  --lk-success: #51ba43;
+  --lk-vc-tile-bg: #242424;
+  --lk-vc-cam-off: #1f1f1f;
+  --lk-vc-btn-bg: #292929;
+  --lk-vc-host-bg: rgba(117, 117, 117, 0.85);
+  --lk-vc-bubble-grey: rgba(235, 235, 235, 0.08);
+  --lk-light-bg-base: #f2f3f5;
+  --lk-light-bg-body: #ffffff;
+  --lk-light-bg-content: #f8f9fa;
+  --lk-light-bg-subnav: #f5f6f7;
+  --lk-light-border: #dee0e3;
+  --lk-light-text-title: #1f2329;
+  --lk-light-text-caption: #646a73;
+  --lk-light-primary: #1456f0;
+  --lk-cal-active: #336df4;
+  --lk-cal-active-bg: #f0f4ff;
+  --lk-cal-now-line: #f54a45;
+}
+
+.lk-root {
+  font-family: var(--font-lk-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.lk-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.lk-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.lk-scroll::-webkit-scrollbar-thumb {
+  background: rgba(166, 166, 166, 0.25);
+  border-radius: 9999px;
+}
+
+.lk-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(166, 166, 166, 0.45);
+}
+
+@keyframes lk-float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.75);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.08);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-84px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-116px) scale(0.92);
+  }
+}
+
+.lk-reaction-float {
+  animation: lk-float-up 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* ── Zoom Workplace Prism & Web Client Tokens ── */
+:root {
+  --zm-bg-default: #ffffff;
+  --zm-bg-neutral: #fcfdfd;
+  --zm-bg-darker: #f1f4f6;
+  --zm-bg-subtler: #f7f9fa;
+  --zm-primary: #0d6bde;
+  --zm-action-blue: #0e71eb;
+  --zm-action-orange: #ff742e;
+  --zm-primary-hover: #0c60c8;
+  --zm-primary-press: #084085;
+  --zm-toggle-selected: #ecf4fd;
+  --zm-text-stronger: #222325;
+  --zm-text-strong: #555b62;
+  --zm-text-neutral: #686f79;
+  --zm-border-subtle: #dfe3e8;
+  --zm-border-input: #c1c6ce;
+  --zm-danger: #da1639;
+  --zm-success: #247f40;
+  --zm-dark-bg: #121316;
+  --zm-dark-sidebar: #18191d;
+  --zm-dark-surface: #1f2025;
+  --zm-room-bg: #131314;
+  --zm-room-bar: #1a1a1c;
+}
+
+.zm-root {
+  font-family: var(--font-zm-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.zm-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.zm-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.zm-scroll::-webkit-scrollbar-thumb {
+  background: rgba(110, 118, 129, 0.28);
+  border-radius: 9999px;
+}
+
+.zm-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(110, 118, 129, 0.45);
+}
+
+.zm-ai-border {
+  background: linear-gradient(135deg, #97d2ec 0%, #4e89ff 38%, #7b77f2 72%, #a864e4 100%);
+}
+
+@keyframes zm-float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.75);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-76px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-104px) scale(0.92);
+  }
+}
+
+.zm-reaction-float {
+  animation: zm-float-up 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }

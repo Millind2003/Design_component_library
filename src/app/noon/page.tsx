@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { NoonShell } from "@/components/sites/noon/NoonShell";
-import { Hero } from "@/components/sites/noon/home/Hero";
+import { NoonShell } from "@/components/sites/saas-products/noon/NoonShell";
+import { Hero } from "@/components/sites/saas-products/noon/home/Hero";
 import {
   BigStatement,
   EthosTeaser,
@@ -9,8 +9,8 @@ import {
   Promo,
   ScienceTeaser,
   Statement,
-} from "@/components/sites/noon/home/Sections";
-import { home } from "@/components/sites/noon/data";
+} from "@/components/sites/saas-products/noon/home/Sections";
+import { home } from "@/components/sites/saas-products/noon/data";
 
 export const metadata: Metadata = {
   title: "NOON WORLD | Functional mushroom gummies & chocolates made by neuroscientists",

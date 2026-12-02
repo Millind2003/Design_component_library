@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { crosswalk } from "@/components/sites/crosswalk/data";
-import { Nav } from "@/components/sites/crosswalk/Nav";
-import { Hero, Statement } from "@/components/sites/crosswalk/Hero";
-import { BigQuote, Footer, Machine2, Services, Stories, Team, Values } from "@/components/sites/crosswalk/Sections";
-import { GridLines, SectionHeader } from "@/components/sites/crosswalk/primitives";
+import { crosswalk } from "@/components/sites/saas-products/crosswalk/data";
+import { Nav } from "@/components/sites/saas-products/crosswalk/Nav";
+import { Hero, Statement } from "@/components/sites/saas-products/crosswalk/Hero";
+import { BigQuote, Footer, Machine2, Services, Stories, Team, Values } from "@/components/sites/saas-products/crosswalk/Sections";
+import { GridLines, SectionHeader } from "@/components/sites/saas-products/crosswalk/primitives";
 
 export const metadata: Metadata = {
   title: "Legal Advice Made Simple | Crosswalk",

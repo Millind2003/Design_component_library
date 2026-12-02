@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { practiceItems, type PracticeItem } from "@/components/sites/learn-lab/data";
+import { practiceItems, type PracticeItem } from "@/components/sites/saas-products/learn-lab/data";
 import {
   BookIcon,
   ChevronRightIcon,
@@ -9,8 +9,8 @@ import {
   RefreshIcon,
   SpeakerIcon,
   ZapIcon,
-} from "@/components/sites/learn-lab/icons";
-import { Card, PageBody, PageHeader, edgeStyle } from "@/components/sites/learn-lab/ui";
+} from "@/components/sites/saas-products/learn-lab/icons";
+import { Card, PageBody, PageHeader, edgeStyle } from "@/components/sites/saas-products/learn-lab/ui";
 
 export const metadata: Metadata = {
   title: "Practice — Duolingo",

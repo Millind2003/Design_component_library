@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Nav } from "@/components/sites/clay/Nav";
-import { Footer } from "@/components/sites/clay/Closing";
-import { AnnouncementBar } from "@/components/sites/clay/marketing/AnnouncementBar";
-import { MarketingHero } from "@/components/sites/clay/marketing/MarketingHero";
-import { LogoWall } from "@/components/sites/clay/marketing/LogoWall";
-import { Pillars } from "@/components/sites/clay/marketing/Pillars";
-import { UseCaseSection } from "@/components/sites/clay/marketing/UseCaseSection";
-import { CaseStudies } from "@/components/sites/clay/marketing/CaseStudies";
-import { useCases } from "@/components/sites/clay/marketing/data";
+import { Nav } from "@/components/sites/saas-products/clay/Nav";
+import { Footer } from "@/components/sites/saas-products/clay/Closing";
+import { AnnouncementBar } from "@/components/sites/saas-products/clay/marketing/AnnouncementBar";
+import { MarketingHero } from "@/components/sites/saas-products/clay/marketing/MarketingHero";
+import { LogoWall } from "@/components/sites/saas-products/clay/marketing/LogoWall";
+import { Pillars } from "@/components/sites/saas-products/clay/marketing/Pillars";
+import { UseCaseSection } from "@/components/sites/saas-products/clay/marketing/UseCaseSection";
+import { CaseStudies } from "@/components/sites/saas-products/clay/marketing/CaseStudies";
+import { useCases } from "@/components/sites/saas-products/clay/marketing/data";
 
 export const metadata: Metadata = {
   title: "Clay for Marketing Teams | Clay.com",

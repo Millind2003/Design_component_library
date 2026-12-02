@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Sidebar } from "@/components/sites/learn-lab/Sidebar";
+import { Sidebar } from "@/components/sites/saas-products/learn-lab/Sidebar";
 
 /* Shell shared by every LearnLab screen: the fixed left rail plus the offset
    that keeps content clear of it. Individual pages own their centre column

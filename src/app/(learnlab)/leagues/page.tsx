@@ -4,9 +4,9 @@ import {
   PROMOTION_CUTOFF,
   leagueTable,
   leagues,
-} from "@/components/sites/learn-lab/data";
-import { ClockIcon, LockIcon, TrophyIcon } from "@/components/sites/learn-lab/icons";
-import { PageBody } from "@/components/sites/learn-lab/ui";
+} from "@/components/sites/saas-products/learn-lab/data";
+import { ClockIcon, LockIcon, TrophyIcon } from "@/components/sites/saas-products/learn-lab/icons";
+import { PageBody } from "@/components/sites/saas-products/learn-lab/ui";
 
 export const metadata: Metadata = {
   title: "Leagues — Duolingo",

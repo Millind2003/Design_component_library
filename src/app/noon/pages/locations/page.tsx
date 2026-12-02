@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { NoonShell } from "@/components/sites/noon/NoonShell";
-import { StoreLocator } from "@/components/sites/noon/StoreLocator";
+import { NoonShell } from "@/components/sites/saas-products/noon/NoonShell";
+import { StoreLocator } from "@/components/sites/saas-products/noon/StoreLocator";
 
 export const metadata: Metadata = {
   title: "Find Us | NOON WORLD",

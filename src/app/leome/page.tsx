@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { leome } from "@/components/sites/leome/data";
-import { Nav } from "@/components/sites/leome/Nav";
-import { Hero } from "@/components/sites/leome/Hero";
-import { Expertise, Insights, IntroPanel, TeamPanel } from "@/components/sites/leome/Sections";
-import { Footer } from "@/components/sites/leome/Footer";
+import { leome } from "@/components/sites/saas-products/leome/data";
+import { Nav } from "@/components/sites/saas-products/leome/Nav";
+import { Hero } from "@/components/sites/saas-products/leome/Hero";
+import { Expertise, Insights, IntroPanel, TeamPanel } from "@/components/sites/saas-products/leome/Sections";
+import { Footer } from "@/components/sites/saas-products/leome/Footer";
 
 export const metadata: Metadata = {
   title: "Legal Advice Made Simple | Leome & Partners",

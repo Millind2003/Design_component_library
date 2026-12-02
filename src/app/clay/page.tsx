@@ -1,10 +1,10 @@
-import { Nav } from "@/components/sites/clay/Nav";
-import { Hero } from "@/components/sites/clay/Hero";
-import { LogoWall } from "@/components/sites/clay/LogoWall";
-import { Flow } from "@/components/sites/clay/Flow";
-import { Prompt } from "@/components/sites/clay/Prompt";
-import { Features } from "@/components/sites/clay/Features";
-import { Customers, Updates, Footer } from "@/components/sites/clay/Closing";
+import { Nav } from "@/components/sites/saas-products/clay/Nav";
+import { Hero } from "@/components/sites/saas-products/clay/Hero";
+import { LogoWall } from "@/components/sites/saas-products/clay/LogoWall";
+import { Flow } from "@/components/sites/saas-products/clay/Flow";
+import { Prompt } from "@/components/sites/saas-products/clay/Prompt";
+import { Features } from "@/components/sites/saas-products/clay/Features";
+import { Customers, Updates, Footer } from "@/components/sites/saas-products/clay/Closing";
 
 export default function ClayPage() {
   return (

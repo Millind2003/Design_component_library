@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { LessonSession } from "@/components/sites/learn-lab/LessonSession";
+import { LessonSession } from "@/components/sites/saas-products/learn-lab/LessonSession";
 
 export const metadata: Metadata = {
   title: "Lesson — Duolingo",

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { livestreamsData, featuredLivestream } from "@/components/sites/clay/livestreams/data";
-import { LivestreamDetail } from "@/components/sites/clay/livestreams/LivestreamDetail";
+import { livestreamsData, featuredLivestream } from "@/components/sites/saas-products/clay/livestreams/data";
+import { LivestreamDetail } from "@/components/sites/saas-products/clay/livestreams/LivestreamDetail";
 
 interface PageProps {
   params: Promise<{ slug: string }>;

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { NoonShell } from "@/components/sites/noon/NoonShell";
-import { ShopAll } from "@/components/sites/noon/shop/ShopAll";
-import { holidayShop } from "@/components/sites/noon/data";
+import { NoonShell } from "@/components/sites/saas-products/noon/NoonShell";
+import { ShopAll } from "@/components/sites/saas-products/noon/shop/ShopAll";
+import { holidayShop } from "@/components/sites/saas-products/noon/data";
 
 export const metadata: Metadata = {
   title: `${holidayShop.title} | NOON WORLD`,
