@@ -5,7 +5,7 @@ import {
   monthlyQuest,
   streakWeek,
   type Quest,
-} from "@/components/sites/learn-lab/data";
+} from "@/components/sites/saas-products/learn-lab/data";
 import {
   BookIcon,
   CheckIcon,
@@ -15,8 +15,8 @@ import {
   GemIcon,
   TargetIcon,
   ZapIcon,
-} from "@/components/sites/learn-lab/icons";
-import { Button3d, Card, PageBody, PageHeader, ProgressBar } from "@/components/sites/learn-lab/ui";
+} from "@/components/sites/saas-products/learn-lab/icons";
+import { Button3d, Card, PageBody, PageHeader, ProgressBar } from "@/components/sites/saas-products/learn-lab/ui";
 
 export const metadata: Metadata = {
   title: "Quests — Duolingo",

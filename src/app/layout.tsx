@@ -7,6 +7,8 @@ import {
   Nunito,
   Archivo,
   Inter,
+  Geist,
+  Outfit,
   Plus_Jakarta_Sans,
   Space_Mono,
 } from "next/font/google";
@@ -26,7 +28,6 @@ const mvSans = Inter_Tight({
 const mvMono = Geist_Mono({
   variable: "--font-mv-mono-brand",
   subsets: ["latin"],
-  weight: ["400", "500"],
   display: "swap",
 });
 
@@ -50,10 +51,12 @@ const cyMono = JetBrains_Mono({
 // Geigy LL Duplex Var (proprietary on planhat.com) → Archivo, the closest free
 // variable grotesque for the display sizes. Body is Inter, which Planhat itself
 // uses; its small uppercase label face (ABC Diatype Medium) maps to Inter 500.
+// The noon.world clone reuses this face as its Styrene A stand-in, which is
+// why the 700 weight (herb titles, FAQ group headings) is loaded too.
 const phDisplay = Archivo({
   variable: "--font-ph-display-brand",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -89,6 +92,22 @@ const mono = Space_Mono({
   display: "swap",
 });
 
+// curaclimate.com: body is Geist (Google Fonts, as on the live site). Display
+// face PP Frama is proprietary → Outfit, the closest free geometric grotesque
+// (single-storey a, round bowls, similar cap width) at the one weight used.
+const cuSans = Geist({
+  variable: "--font-cu-sans-brand",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+});
+const cuDisplay = Outfit({
+  variable: "--font-cu-display-brand",
+  subsets: ["latin"],
+  weight: ["500"],
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: "Companion.energy | Smarter Energy Management for Complex Environments",
   description:
@@ -103,7 +122,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${sans.variable} ${mono.variable} ${round.variable} ${mvSans.variable} ${mvMono.variable} ${cySans.variable} ${cyMono.variable} ${phDisplay.variable} ${phSans.variable} h-full antialiased`}
+      className={`${sans.variable} ${mono.variable} ${round.variable} ${mvSans.variable} ${mvMono.variable} ${cySans.variable} ${cyMono.variable} ${phDisplay.variable} ${phSans.variable} ${cuSans.variable} ${cuDisplay.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

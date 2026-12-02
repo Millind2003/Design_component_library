@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { blogPosts } from "@/components/sites/clay/blog/data";
-import { BlogPostDetail } from "@/components/sites/clay/blog/BlogPostDetail";
+import { blogPosts } from "@/components/sites/saas-products/clay/blog/data";
+import { BlogPostDetail } from "@/components/sites/saas-products/clay/blog/BlogPostDetail";
 
 interface PageProps {
   params: Promise<{ slug: string }>;

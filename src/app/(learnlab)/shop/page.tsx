@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { shopSections, type ShopItem } from "@/components/sites/learn-lab/data";
+import { shopSections, type ShopItem } from "@/components/sites/saas-products/learn-lab/data";
 import {
   FlameIcon,
   GemIcon,
   HeartIcon,
   InfinityIcon,
   ShieldIcon,
-} from "@/components/sites/learn-lab/icons";
-import { PageBody, edgeStyle } from "@/components/sites/learn-lab/ui";
+} from "@/components/sites/saas-products/learn-lab/icons";
+import { PageBody, edgeStyle } from "@/components/sites/saas-products/learn-lab/ui";
 
 export const metadata: Metadata = {
   title: "Shop — Duolingo",

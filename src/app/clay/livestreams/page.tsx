@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { LivestreamsHub } from "@/components/sites/clay/livestreams/LivestreamsHub";
+import { LivestreamsHub } from "@/components/sites/saas-products/clay/livestreams/LivestreamsHub";
 
 export const metadata: Metadata = {
   title: "GTM livestreams | Clay.com",

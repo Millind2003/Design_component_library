@@ -1,14 +1,14 @@
-import { Navbar } from "@/components/sites/companion-energy/Navbar";
-import { Hero } from "@/components/sites/companion-energy/Hero";
-import { Platform } from "@/components/sites/companion-energy/Platform";
-import { Benefits } from "@/components/sites/companion-energy/Benefits";
-import { Testimonials } from "@/components/sites/companion-energy/Testimonials";
-import { HowItWorks } from "@/components/sites/companion-energy/HowItWorks";
-import { Automation } from "@/components/sites/companion-energy/Automation";
-import { Industries } from "@/components/sites/companion-energy/Industries";
-import { WhyCompanion } from "@/components/sites/companion-energy/WhyCompanion";
-import { FinalCta } from "@/components/sites/companion-energy/FinalCta";
-import { Footer } from "@/components/sites/companion-energy/Footer";
+import { Navbar } from "@/components/sites/saas-products/companion-energy/Navbar";
+import { Hero } from "@/components/sites/saas-products/companion-energy/Hero";
+import { Platform } from "@/components/sites/saas-products/companion-energy/Platform";
+import { Benefits } from "@/components/sites/saas-products/companion-energy/Benefits";
+import { Testimonials } from "@/components/sites/saas-products/companion-energy/Testimonials";
+import { HowItWorks } from "@/components/sites/saas-products/companion-energy/HowItWorks";
+import { Automation } from "@/components/sites/saas-products/companion-energy/Automation";
+import { Industries } from "@/components/sites/saas-products/companion-energy/Industries";
+import { WhyCompanion } from "@/components/sites/saas-products/companion-energy/WhyCompanion";
+import { FinalCta } from "@/components/sites/saas-products/companion-energy/FinalCta";
+import { Footer } from "@/components/sites/saas-products/companion-energy/Footer";
 
 export default function Home() {
   return (

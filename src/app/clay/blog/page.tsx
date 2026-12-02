@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BlogHub } from "@/components/sites/clay/blog/BlogHub";
+import { BlogHub } from "@/components/sites/saas-products/clay/blog/BlogHub";
 
 export const metadata: Metadata = {
   title: "Blog | Go-to-market with Clay",

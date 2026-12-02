@@ -5,20 +5,20 @@ import {
   profile,
   profileStats,
   type Achievement,
-} from "@/components/sites/learn-lab/data";
+} from "@/components/sites/saas-products/learn-lab/data";
 import {
   FlameIcon,
   MedalIcon,
   TrophyIcon,
   ZapIcon,
-} from "@/components/sites/learn-lab/icons";
+} from "@/components/sites/saas-products/learn-lab/icons";
 import {
   Button3d,
   Card,
   PageBody,
   ProgressBar,
   StatTile,
-} from "@/components/sites/learn-lab/ui";
+} from "@/components/sites/saas-products/learn-lab/ui";
 
 export const metadata: Metadata = {
   title: "Profile — Duolingo",

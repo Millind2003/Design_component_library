@@ -1,11 +1,11 @@
-import { Nav, Hero, Logos } from "@/components/sites/planhat/Hero";
+import { Nav, Hero, Logos } from "@/components/sites/saas-products/planhat/Hero";
 import {
   Automate,
   Awards,
   Platform,
   Applications,
   Outcomes,
-} from "@/components/sites/planhat/Sections";
+} from "@/components/sites/saas-products/planhat/Sections";
 import {
   Industries,
   Story,
@@ -13,7 +13,7 @@ import {
   Promos,
   Cta,
   Footer,
-} from "@/components/sites/planhat/Closing";
+} from "@/components/sites/saas-products/planhat/Closing";
 
 export default function PlanhatPage() {
   return (
