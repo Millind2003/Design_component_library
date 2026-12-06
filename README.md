@@ -31,6 +31,15 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | **Lark (Superapp & VC Meeting Room)** | `/lark` (`?screen=messenger\|messenger-chat\|edit-filter\|chat-settings\|meetings\|prejoin\|room\|room-details\|room-participants\|room-chat\|room-settings\|calendar\|docs\|drive\|templates\|contacts\|tasks\|search`) | Universe Design Framed Shell (`NotificationBanner` `#194294` + `LarkRail` `#465069`), `MessengerView` (Collapsible Filter Column, Chats List, `"Your every idea sparkles"`, `Lark Solution Consultant - AI Agent` + Composer, `Edit filter` Modal, Chat `Settings` Drawer), `MeetingsLandingView` + `PreJoin` Card, Dark `MeetingRoomView` (`Meeting Details` + `Network` Popovers, `Layout` Switcher, Reactions & Burst Stickers, Mic/Cam `^` Popovers, `Participants` & `Chat` `400px` Sidebars, 3-Tab `SettingsModal` with Effects Virtual Backgrounds & Call Statistics), Light `CalendarView`, Light `DocsView` + `TemplatesModal`, `ContactsView`, `TasksView`, `Ctrl+K` `GlobalSearchModal` |
 | **Zoom Workplace & CTA Suite** | `/zoom` (`?screen=home\|join\|schedule\|pmi-settings\|chat\|calendar\|contacts\|settings\|search\|upgrade\|checkout\|prejoin\|room\|room-participants\|room-chat\|room-host-tools\|room-settings\|hub\|recordings\|summaries\|scheduler\|canvas\|whiteboard\|clips\|tasks\|mynotes`) | Light `ZoomHeader` (Discover Products Mega-Menu, Pricing, History, `Ctrl+K` Search, Upgrade, Activity Drawer, Profile Menu) + `ZoomRail` + Mobile Drawer, `HomeView` (`4:40 PM`, `#ff742e` `New meeting` + PMI Submenu & `PmiSettingsView`, `#0e71eb` `JoinMeetingModal`, `Schedule` Inline Composer, Cyber Week `CheckoutCartModal`, `UpgradePricingModal`, `PreJoinPromptModal`), Dark `MeetingRoomView` (Info/Encryption/AI Bar, `Unmute`/`Video`, `Participants`, `Chat`, `React` Bursts, `Share`, `Host tools`, `Show Captions`, 6-Tab `Settings`), Plus `Hub`/`Recordings`/`Summaries`/`Scheduler`/`Canvas`/`Whiteboard`/`Clips`/`Tasks`/`My Notes` (Split AI Companion) |
 
+### Aesthetic Portfolio
+
+| Collection | Preview Route | Key Components |
+| :--- | :--- | :--- |
+| **Rachel Chen (Product Designer)** | `/rachelchen` (`?page=work\|fun\|notes\|about\|openai\|notion\|figma`) | 12-Col Fixed `RachelShell` (Paper Grain Overlay, Orange Square Active Indicator, Desktop Custom Action Cursor, Expandable `RacheLLM` AI Chat Drawer), `WorkView` (Libre Baskerville Serif Hero + Asymmetric 2-Col Video/Image Project Grid), `FunView` (Filterable 4-Col Masonry), `NotesView` (Pastel Sticky Guestbook + Inline `+ New note` Composer), `AboutView` (Bio, Timeline, `01`–`06` Photo Grid), `CaseStudyView` (`OpenAI x Hardware`, `Notion`, `Figma` Editorial Templates + Video Controls & Carousel) |
+| **Gahan Rao (Portfolio & Interactive Shaders)** | `/gahan` (`?page=home\|about\|photography\|arkade\|audioviz\|polls\|circles\|spacedots&effect=stretch\|bulge\|drum\|shatter\|thanos`) | Dual-Pass Three.js GLSL `EffectCarouselCanvas` (5 Interactive Effects: `Stretch` Chromatic Flare & Hue Rim, `Bulge` Convex Fisheye, `Drum` Cylindrical Curvature + Shading, `Shatter` 35-Voronoi Tumbling Shards, `Dust` 32,000 Curl Particle Burn), Spring ODE `SegmentedControl`, Staggered Blur-In Intro, `LetterRollLink` Hover, Web Audio `GainNode` + Compressor Engine (`sound.ts`), `AboutView` 3D Flip Photo Viewer (`rotateY(360deg)`), `PhotographyView` + Lightbox, `ProjectDetailView` (6-Layer `EdgeBlurBars`, Scroll Progress Ring To-Top, Parallax `"Up next"` Footer, `Circles` 6-Digit Pin Gate, `SpaceDotsView` Three.js Visualizer) |
+| **Shreeya Desai (Editorial & Interactive Motion)** | `/shreeya` (`?project=wibey\|tokenmind\|policyvisualizer\|defenderx\|credentialmanagement\|traces\|sharedsecrets`) | Cream `#FDFDF5` Editorial Canvas (`Instrument Serif` + `General Sans`), Spring `CustomCursor` Dot, Auto-Hiding `FloatingPillNav`, Character-by-Character Hero Entrance + 3 `ImageCycler` Photo Slots + Hand-Drawn Tulip/Smiley SVGs, Staggered `Selected Works` with Circular Hover `↗` Badge, 19-Photo Radial `ArcCarousel`, Fixed Chartreuse `#EAF3B2` Reveal Footer with Real-Time Cursor-Tracking `GooglyResumeButton` & Giant `Shreeya` Wordmark, Plus Dark `#161616` `CaseStudyView` (`AudioStoryPlayer` MP3 Waveform, Sticky TOC, Interactive `SplitImageCompare` Slider, Looping Demos) |
+| **Ritik Goyal (AI-Native B2B Product Designer)** | `/ritik` (`?page=home\|work\|ai\|about\|photon-pulse\|sana\|map-rig\|copy-agent\|...&filter=all\|product-design\|website-design\|others`) | `#fafcfd` Paper + `#0a3bae` Royal Blue Brand (`Tiempos` + `Figtree` + `Geist Mono Caps` + `PixelOperator`), Ordered 4×4 Bayer Halftone `HeroPortraitStage` & Scroll-Docked `HowIWorkStage` `<canvas>`, Spring Pill `HoverCursor` + `ClickSparkLayer`, `TypewriterWords` Hero, `ScrambleText` Nav, Pointer-Inertia `DragStrip` Work Galleries, Interactive `TL;DR` Strikethrough Skim Mode (`01.`–`05.`), Opposing-Row 25-Screen `GalleryStrips` + Lightbox Modal, Procedural Parallax `PixelSceneBand` Skyline & Space Scenes with Ambient Birds/City Audio, and Full Sticky-TOC `Photon Pulse` & `Sana` Case Studies |
+
 ### SaaS Product & Brand References
 
 | Collection | Preview Route | Key Components |
@@ -58,12 +67,16 @@ D:\Design_component_library/
 │   ├── app/                    # Next.js routes & showcase pages
 │   │   ├── (learnlab)/         # Gamified app pages (learn, quests, shop, etc.)
 │   │   ├── clay/               # Clay clone page & layout (+ clay-for-marketing)
+│   │   ├── gahan/              # Gahan Rao Portfolio (+ WebGL shader carousel & effects)
 │   │   ├── lark/               # Lark Superapp & VC Meeting Room
 │   │   ├── meet/               # Google Meet (GM3 Workspace, Room & In-person notes)
 │   │   ├── minerva/            # Minerva page & layout
 │   │   ├── pallet/             # Pallet page & layout
 │   │   ├── planhat/            # Planhat page & layout
+│   │   ├── rachelchen/         # Rachel Chen Aesthetic Portfolio
+│   │   ├── ritik/              # Ritik Goyal AI-Native B2B Portfolio & Case Studies
 │   │   ├── sculpt/             # Sculpt conference page
+│   │   ├── shreeya/            # Shreeya Desai Editorial Portfolio & Case Studies
 │   │   ├── webex/              # Webex Unified App & Meetings
 │   │   ├── zoom/               # Zoom Workplace & CTA suite
 │   │   ├── globals.css         # OKLCH color tokens, typography & animations
@@ -71,6 +84,11 @@ D:\Design_component_library/
 │   │   └── page.tsx            # Main showcase home (Companion Energy)
 │   ├── components/
 │   │   ├── sites/              # Categorized modular site suites
+│   │   │   ├── aesthetic-portfolio/
+│   │   │   │   ├── gahan/      # Gahan Rao WebGL effects portfolio suite
+│   │   │   │   ├── rachel-chen/ # Rachel Chen portfolio & case study templates
+│   │   │   │   ├── ritik/      # Ritik Goyal Bayer-dither, TL;DR & pixel-city suite
+│   │   │   │   └── shreeya/    # Shreeya Desai editorial + googly-eye/arc suite
 │   │   │   ├── video-conference/
 │   │   │   │   ├── lark/       # Lark Superapp & VC Room suite
 │   │   │   │   ├── meet/       # Google Meet GM3 Workspace suite
@@ -129,6 +147,10 @@ in one app without colliding:
 | `gm-` | Google Meet (Video Conference) |
 | `lk-` | Lark (Video Conference) |
 | `zm-` | Zoom Workplace (Video Conference) |
+| `rc-` | Rachel Chen (Aesthetic Portfolio) |
+| `gn-` | Gahan Rao (Aesthetic Portfolio) |
+| `sd-` | Shreeya Desai (Aesthetic Portfolio) |
+| `rg-` | Ritik Goyal (Aesthetic Portfolio) |
 
 Sculpt also ships its own utility layer (`.sc-container`, `.sc-h1`…`.sc-h3`,
 `.sc-text-*`, `.sc-eyebrow`, `.sc-btn`, `.sc-marquee-y`), so most Sculpt
