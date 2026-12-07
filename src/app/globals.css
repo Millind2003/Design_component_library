@@ -28,6 +28,189 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "twkLausanne";
+  src: url("/sites/rachelchen/fonts/twkLausanne-300.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "twkLausanne";
+  src: url("/sites/rachelchen/fonts/twkLausanne-400.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "twkLausanne";
+  src: url("/sites/rachelchen/fonts/twkLausanne-500.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "twkLausanne";
+  src: url("/sites/rachelchen/fonts/twkLausanne-600.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RcLibreBaskerville";
+  src: url("/sites/rachelchen/fonts/LibreBaskerville-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RcLibreBaskerville";
+  src: url("/sites/rachelchen/fonts/LibreBaskerville-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RcDMMono";
+  src: url("/sites/rachelchen/fonts/DMMono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GnClashGrotesk";
+  src: url("/sites/gahan/fonts/ClashGrotesk-Variable.ttf") format("truetype");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GnBrockmann";
+  src: url("/sites/gahan/fonts/brockmann-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GnBrockmann";
+  src: url("/sites/gahan/fonts/brockmann-medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GnBrockmann";
+  src: url("/sites/gahan/fonts/brockmann-semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GnBrockmann";
+  src: url("/sites/gahan/fonts/brockmann-bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SdInstrumentSerif";
+  src: url("/sites/shreeya/fonts/InstrumentSerif-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SdInstrumentSerif";
+  src: url("/sites/shreeya/fonts/InstrumentSerif-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SdGeneralSans";
+  src: url("/sites/shreeya/fonts/GeneralSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SdGeneralSans";
+  src: url("/sites/shreeya/fonts/GeneralSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SdGeneralSans";
+  src: url("/sites/shreeya/fonts/GeneralSans-Semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SdManrope";
+  src: url("/sites/shreeya/fonts/Manrope-Regular.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RgTiempos";
+  src: url("/sites/ritik/fonts/tiempos.woff2") format("woff2");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RgDisplayPatch";
+  src: url("/sites/ritik/fonts/display-glyph-patch.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+20B9, U+2190-2193;
+}
+
+@font-face {
+  font-family: "RgFigtree";
+  src: url("/sites/ritik/fonts/figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RgMonoLabel";
+  src: url("/sites/ritik/fonts/geist-mono-caps.woff2") format("woff2");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RgPixelOperator";
+  src: url("/sites/ritik/fonts/PixelOperator.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -239,6 +422,52 @@
   --color-zm-dark-surface: var(--zm-dark-surface);
   --color-zm-room-bg: var(--zm-room-bg);
   --font-zm-sans: "AlmadenSans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  /* rachelchen.tech Aesthetic Portfolio tokens (rc- prefix) */
+  --color-rc-bg: var(--rc-bg);
+  --color-rc-slate: var(--rc-slate);
+  --color-rc-accent: var(--rc-accent);
+  --color-rc-ink-100: var(--rc-ink-100);
+  --color-rc-ink-80: var(--rc-ink-80);
+  --color-rc-ink-55: var(--rc-ink-55);
+  --color-rc-ink-45: var(--rc-ink-45);
+  --color-rc-ink-40: var(--rc-ink-40);
+  --color-rc-ink-25: var(--rc-ink-25);
+  --color-rc-surface-muted: var(--rc-surface-muted);
+  --color-rc-surface-strong: var(--rc-surface-strong);
+  --color-rc-border: var(--rc-border);
+  --font-rc-sans: "twkLausanne", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-rc-serif: "RcLibreBaskerville", Georgia, "Times New Roman", serif;
+  --font-rc-mono: "RcDMMono", ui-monospace, SFMono-Regular, monospace;
+  /* gahan.earth Aesthetic Portfolio tokens (gn- prefix) */
+  --color-gn-bg: var(--gn-bg);
+  --color-gn-ink: var(--gn-ink);
+  --color-gn-ink-muted: var(--gn-ink-muted);
+  --color-gn-ink-faint: var(--gn-ink-faint);
+  --color-gn-accent: var(--gn-accent);
+  --color-gn-line: var(--gn-line);
+  --font-gn-display: "GnClashGrotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-gn-body: "GnBrockmann", system-ui, -apple-system, sans-serif;
+  /* shreeyadesai.com Aesthetic Portfolio tokens (sd- prefix) */
+  --color-sd-cream: var(--sd-cream);
+  --color-sd-cobalt: var(--sd-cobalt);
+  --color-sd-lime: var(--sd-lime);
+  --color-sd-periwinkle: var(--sd-periwinkle);
+  --color-sd-black: var(--sd-black);
+  --color-sd-dark: var(--sd-dark);
+  --font-sd-serif: "SdInstrumentSerif", Georgia, "Times New Roman", serif;
+  --font-sd-sans: "SdGeneralSans", system-ui, -apple-system, sans-serif;
+  --font-sd-manrope: "SdManrope", system-ui, -apple-system, sans-serif;
+  /* ritikgoyal.in Aesthetic Portfolio tokens (rg- prefix) */
+  --color-rg-paper: var(--rg-paper);
+  --color-rg-ink: var(--rg-ink);
+  --color-rg-muted: var(--rg-muted);
+  --color-rg-hairline: var(--rg-hairline);
+  --color-rg-accent: var(--rg-accent);
+  --color-rg-casebody: var(--rg-casebody);
+  --font-rg-display: "RgDisplayPatch", "RgTiempos", Georgia, serif;
+  --font-rg-body: "RgFigtree", system-ui, -apple-system, sans-serif;
+  --font-rg-label: "RgMonoLabel", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-rg-pixel: "RgPixelOperator", ui-monospace, monospace;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -3510,4 +3739,601 @@
 
 .zm-reaction-float {
   animation: zm-float-up 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* ── Rachel Chen Aesthetic Portfolio Tokens ── */
+:root {
+  --rc-bg: #ffffff;
+  --rc-slate: #32404f;
+  --rc-accent: #e65f2e;
+  --rc-ink-100: #32404f;
+  --rc-ink-80: color-mix(in srgb, #32404f 80%, transparent);
+  --rc-ink-70: color-mix(in srgb, #32404f 70%, transparent);
+  --rc-ink-55: color-mix(in srgb, #32404f 55%, transparent);
+  --rc-ink-45: color-mix(in srgb, #32404f 45%, transparent);
+  --rc-ink-40: color-mix(in srgb, #32404f 40%, transparent);
+  --rc-ink-25: color-mix(in srgb, #32404f 25%, transparent);
+  --rc-surface-muted: color-mix(in srgb, #32404f 4%, transparent);
+  --rc-surface-subtle: color-mix(in srgb, #32404f 5%, transparent);
+  --rc-surface-strong: color-mix(in srgb, #32404f 10%, transparent);
+  --rc-border: color-mix(in srgb, #32404f 8%, transparent);
+  --rc-border-strong: color-mix(in srgb, #32404f 20%, transparent);
+}
+
+.rc-root {
+  font-family: var(--font-rc-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.rc-serif {
+  font-family: var(--font-rc-serif);
+}
+
+.rc-mono {
+  font-family: var(--font-rc-mono);
+}
+
+.rc-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 240px 240px;
+  opacity: 0.28;
+}
+
+@media (min-width: 1024px) {
+  .rc-root.rc-custom-cursor,
+  .rc-root.rc-custom-cursor * {
+    cursor: none !important;
+  }
+}
+
+.rc-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.rc-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rc-scroll::-webkit-scrollbar-thumb {
+  background: rgba(50, 64, 79, 0.2);
+  border-radius: 9999px;
+}
+
+@keyframes rc-fade-in {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+.rc-fade-in {
+  animation: rc-fade-in 0.3s ease-out forwards;
+}
+
+/* ── Gahan Rao Portfolio Tokens & Motion System (gahan.earth) ── */
+:root {
+  --gn-bg: #F2F2F2;
+  --gn-ink: #282B32;
+  --gn-ink-muted: #82849A;
+  --gn-ink-faint: #D7D8E4;
+  --gn-accent: #EC4F10;
+  --gn-line: #D9D9D9;
+  --gn-spring-dur: 0.85s;
+  --gn-stagger: 0.05s;
+  --gn-spring: linear(
+    0, 0.0777 2%, 0.1696 4%, 0.2688 6%, 0.3703 8%, 0.4698 10%, 0.5644 12%,
+    0.6517 14%, 0.7306 16%, 0.8002 18%, 0.8602 20%, 0.9109 22%, 0.9526 24%,
+    0.9861 26%, 1.012 28%, 1.0314 30%, 1.045 32%, 1.0538 34%, 1.0585 36%,
+    1.0601 38%, 1.0592 40%, 1.0564 42%, 1.0523 44%, 1.0473 46%, 1.0418 48%,
+    1.0362 50%, 1.0306 52%, 1.0253 54%, 1.0203 56%, 1.0158 58%, 1.0118 60%,
+    1.0084 62%, 1.0055 64%, 1.0031 66%, 1.0011 68%, 0.9996 70%, 0.9984 72%,
+    0.9976 74%, 0.9971 76%, 0.9968 78%, 0.9967 80%, 0.9967 82%, 0.9968 84%,
+    0.997 86%, 0.9973 88%, 0.9976 90%, 0.9979 92%, 0.9982 94%, 0.9985 96%,
+    0.9988 98%, 1
+  );
+  --gn-spring-capped: linear(
+    0, 0.0777 2%, 0.1696 4%, 0.2688 6%, 0.3703 8%, 0.4698 10%, 0.5644 12%,
+    0.6517 14%, 0.7306 16%, 0.8002 18%, 0.8602 20%, 0.9109 22%, 0.9526 24%,
+    0.9861 26%, 1 28%, 1 30%, 1 32%, 1 34%, 1 36%, 1 38%, 1 40%, 1 42%, 1 44%,
+    1 46%, 1 48%, 1 50%, 1 52%, 1 54%, 1 56%, 1 58%, 1 60%, 1 62%, 1 64%, 1 66%,
+    1 68%, 0.9996 70%, 0.9984 72%, 0.9976 74%, 0.9971 76%, 0.9968 78%,
+    0.9967 80%, 0.9967 82%, 0.9968 84%, 0.997 86%, 0.9973 88%, 0.9976 90%,
+    0.9979 92%, 0.9982 94%, 0.9985 96%, 0.9988 98%, 1
+  );
+}
+
+.gn-root {
+  background: var(--gn-bg);
+  color: var(--gn-ink);
+  font-family: var(--font-gn-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100dvh;
+}
+
+.gn-root ::selection {
+  background: var(--gn-selection, var(--gn-accent));
+  color: #ffffff;
+}
+
+.gn-display {
+  font-family: var(--font-gn-display);
+}
+
+@keyframes gn-blur-in {
+  from {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: none;
+  }
+}
+
+@keyframes gn-carousel-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gn-pp-rise {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes gn-pp-clear {
+  from {
+    opacity: 0;
+    filter: blur(12px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes gn-rule-in {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.gn-blur-intro {
+  opacity: 0;
+  animation: gn-blur-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--gn-intro-delay, 0s) forwards;
+}
+
+.gn-returning .gn-blur-intro {
+  opacity: 1;
+  animation: none;
+}
+
+.gn-spring-enter {
+  opacity: 0;
+  animation:
+    gn-pp-rise var(--gn-spring-dur) cubic-bezier(0.34, 1.3, 0.64, 1) calc(var(--gn-i, 0) * var(--gn-stagger)) both,
+    gn-pp-clear var(--gn-spring-dur) cubic-bezier(0.22, 1, 0.36, 1) calc(var(--gn-i, 0) * var(--gn-stagger)) both;
+}
+
+@supports (animation-timing-function: linear(0, 1)) {
+  .gn-spring-enter {
+    animation:
+      gn-pp-rise var(--gn-spring-dur) var(--gn-spring) calc(var(--gn-i, 0) * var(--gn-stagger)) both,
+      gn-pp-clear var(--gn-spring-dur) var(--gn-spring-capped) calc(var(--gn-i, 0) * var(--gn-stagger)) both;
+  }
+}
+
+.gn-reveal-pending {
+  opacity: 0;
+  animation: none;
+}
+
+.gn-reveal-pending.gn-reveal-done {
+  animation:
+    gn-pp-rise var(--gn-spring-dur) cubic-bezier(0.34, 1.3, 0.64, 1) both,
+    gn-pp-clear var(--gn-spring-dur) cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@supports (animation-timing-function: linear(0, 1)) {
+  .gn-reveal-pending.gn-reveal-done {
+    animation:
+      gn-pp-rise var(--gn-spring-dur) var(--gn-spring) both,
+      gn-pp-clear var(--gn-spring-dur) var(--gn-spring-capped) both;
+  }
+}
+
+.gn-meta-rule {
+  position: relative;
+}
+
+.gn-meta-rule::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+  background: var(--gn-line);
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: gn-rule-in var(--gn-spring-dur) cubic-bezier(0.22, 1, 0.36, 1) calc(3 * var(--gn-stagger)) forwards;
+}
+
+@supports (animation-timing-function: linear(0, 1)) {
+  .gn-meta-rule::before {
+    animation-timing-function: var(--gn-spring-capped);
+  }
+}
+
+/* Per-character spring letter roll hover */
+.gn-roll-word {
+  display: inline-flex;
+  white-space: pre;
+  vertical-align: bottom;
+}
+
+.gn-roll-letter {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.gn-roll-a,
+.gn-roll-b {
+  display: inline-block;
+  transition: transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition-delay: calc(var(--gn-ci, 0) * 20ms);
+  will-change: transform;
+}
+
+.gn-roll-b {
+  position: absolute;
+  left: 0;
+  top: 100%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gn-roll:hover .gn-roll-a,
+  .gn-roll:hover .gn-roll-b,
+  .gn-roll:focus-visible .gn-roll-a,
+  .gn-roll:focus-visible .gn-roll-b {
+    transform: translateY(-100%);
+  }
+}
+
+/* Sound label kinetic morph transitions */
+.gn-sl-letter {
+  display: inline-block;
+  transition:
+    transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--gn-si, 0) * 20ms),
+    opacity 300ms ease calc(var(--gn-si, 0) * 20ms),
+    filter 300ms ease calc(var(--gn-si, 0) * 20ms);
+}
+
+/* About tilted cards straightener + 3D flip back */
+.gn-photo-card {
+  transform: rotate(var(--gn-tilt, 0deg));
+  transition: transform 0.6s cubic-bezier(0.34, 1.3, 0.64, 1);
+}
+
+@supports (animation-timing-function: linear(0, 1)) {
+  .gn-photo-card {
+    transition: transform var(--gn-spring-dur) var(--gn-spring);
+  }
+}
+
+.gn-photos:has(.gn-photo:hover) .gn-photo-card,
+.gn-photos:has(.gn-photo:focus-visible) .gn-photo-card,
+.gn-photos.is-straight .gn-photo-card {
+  transform: none;
+}
+
+/* Progressive 6-layer edge blur strips */
+.gn-edge-blur {
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  height: calc(var(--gn-edge, 88px) + 2px);
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.gn-edge-blur--top {
+  top: -2px;
+  --gn-dir: to top;
+}
+
+.gn-edge-blur--bottom {
+  bottom: -2px;
+  --gn-edge: 112px;
+  --gn-dir: to bottom;
+}
+
+.gn-edge-blur > span {
+  position: absolute;
+  inset: 0;
+  -webkit-backdrop-filter: blur(var(--gn-b));
+  backdrop-filter: blur(var(--gn-b));
+  -webkit-mask-image: linear-gradient(
+    var(--gn-dir),
+    transparent var(--gn-s0),
+    #000 var(--gn-s1),
+    #000 var(--gn-s2),
+    transparent var(--gn-s3)
+  );
+  mask-image: linear-gradient(
+    var(--gn-dir),
+    transparent var(--gn-s0),
+    #000 var(--gn-s1),
+    #000 var(--gn-s2),
+    transparent var(--gn-s3)
+  );
+}
+
+.gn-edge-blur::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    var(--gn-dir),
+    rgba(242, 242, 242, 0) 0%,
+    rgba(242, 242, 242, 0.55) 100%
+  );
+}
+
+/* Up Next underline expansion on hover */
+.gn-up-next-label::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.75);
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gn-up-next-link:hover .gn-up-next-label::after,
+.gn-up-next-link:focus-visible .gn-up-next-label::after {
+  width: 100%;
+}
+
+/* PIN wrong code shake animation */
+@keyframes gn-code-shake {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-10px); }
+  30% { transform: translateX(9px); }
+  45% { transform: translateX(-7px); }
+  60% { transform: translateX(6px); }
+  75% { transform: translateX(-3px); }
+  90% { transform: translateX(2px); }
+}
+
+.gn-shake {
+  animation: gn-code-shake 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gn-blur-intro,
+  .gn-spring-enter,
+  .gn-reveal-pending.gn-reveal-done {
+    animation: fade-in 0.3s ease-out forwards !important;
+  }
+  .gn-roll-a,
+  .gn-roll-b,
+  .gn-photo-card {
+    transition: none !important;
+  }
+}
+
+/* ── Shreeya Desai Aesthetic Portfolio Tokens & Animations ── */
+:root {
+  --sd-cream: #fdfdf5;
+  --sd-cobalt: #3d568f;
+  --sd-cobalt-heading: #3b5791;
+  --sd-lime: #eaf3b2;
+  --sd-periwinkle: #9fbaf1;
+  --sd-black: #1a1a1a;
+  --sd-dark: #161616;
+  --sd-dark-card: #1f1f1f;
+}
+
+.sd-root {
+  background: var(--sd-cream);
+  color: var(--sd-cobalt);
+  font-family: var(--font-sd-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sd-root-dark {
+  background: var(--sd-dark);
+  color: #fafafa;
+  font-family: var(--font-sd-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sd-serif {
+  font-family: var(--font-sd-serif);
+}
+
+.sd-sans {
+  font-family: var(--font-sd-sans);
+}
+
+.sd-manrope {
+  font-family: var(--font-sd-manrope);
+}
+
+@keyframes sd-char-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sd-media-rise {
+  from {
+    opacity: 0;
+    transform: translateY(84px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sd-char {
+  display: inline-block;
+  opacity: 0;
+  animation: sd-char-up 0.8s cubic-bezier(0.33, 1, 0.68, 1) var(--sd-delay, 0s) forwards;
+}
+
+.sd-media-enter {
+  opacity: 0;
+  animation: sd-media-rise 1.25s cubic-bezier(0.22, 1, 0.36, 1) var(--sd-delay, 0.45s) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sd-char,
+  .sd-media-enter {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
+
+/* =========================================================
+ * ritikgoyal.in — Aesthetic Portfolio Tokens & Effects
+ * ======================================================= */
+:root {
+  --rg-paper: #fafcfd;
+  --rg-ink: #1c1b17;
+  --rg-muted: #5d5a51;
+  --rg-hairline: #e4e2db;
+  --rg-accent: #0a3bae;
+  --rg-casebody: #6b6b67;
+}
+
+.font-rg-display {
+  font-family: "RgDisplayPatch", "RgTiempos", Georgia, serif;
+  font-synthesis-weight: none;
+}
+
+.font-rg-body {
+  font-family: "RgFigtree", system-ui, -apple-system, sans-serif;
+}
+
+.font-rg-label {
+  font-family: "RgMonoLabel", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-synthesis-weight: none;
+}
+
+.font-rg-pixel {
+  font-family: "RgPixelOperator", ui-monospace, monospace;
+}
+
+.rg-root[data-rg-hovercursor="on"] *,
+.rg-root[data-rg-hovercursor="on"] *::before,
+.rg-root[data-rg-hovercursor="on"] *::after {
+  cursor: none !important;
+}
+
+.rg-root[data-rg-hovercursor="on"] input,
+.rg-root[data-rg-hovercursor="on"] textarea,
+.rg-root[data-rg-hovercursor="on"] select,
+.rg-root[data-rg-hovercursor="on"] [contenteditable="true"] {
+  cursor: auto !important;
+}
+
+[data-rg-hiw-heading] {
+  transition: color 0.2s, background-color 0.2s;
+}
+
+[data-rg-hiw-heading][data-over-image="true"] {
+  color: var(--rg-accent);
+  background-color: var(--rg-paper);
+}
+
+[data-rg-skim="dim"] {
+  transition: opacity 0.25s;
+}
+
+[data-rg-tldr="on"] [data-rg-skim="dim"] {
+  opacity: 0.28;
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
+
+[data-rg-skim="keep"] {
+  transition: color 0.25s;
+}
+
+[data-rg-tldr="on"] [data-rg-skim="keep"] {
+  color: var(--rg-ink);
+}
+
+@keyframes rg-tw-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.rg-tw-caret {
+  animation: 1.05s step-end infinite rg-tw-blink;
+}
+
+@keyframes rg-marquee-drift {
+  to {
+    transform: translate(-50%);
+  }
+}
+
+.rg-animate-marquee-ltr {
+  animation: 60s linear infinite reverse rg-marquee-drift;
+}
+
+.rg-animate-marquee-rtl {
+  animation: 60s linear infinite rg-marquee-drift;
+}
+
+@keyframes rg-sound-hint-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rg-animate-sound-hint-bob {
+    animation: 2.4s ease-in-out infinite rg-sound-hint-bob;
+  }
 }

@@ -1,0 +1,20 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!--
+  The RTK mark. Next's file convention: this path IS the favicon, so there is no
+  <link rel="icon"> anywhere in app/layout to keep in sync.
+
+  ⚠️ THE CLIP PATH IS LOAD-BEARING, not leftover export cruft. The R's leg runs
+  to y=32, i.e. hard to the bottom edge, so without the clip it would square off
+  the two bottom corners the rx="2" is rounding.
+-->
+<g clip-path="url(#rtk-clip)">
+<rect width="32" height="32" rx="2" fill="#003CB6"/>
+<path d="M1.684 6.836H9.532C14.14 6.836 17.236 9.644 17.236 13.928C17.236 17.276 15.148 19.148 11.836 19.688C12.556 21.02 14.464 24.548 17.092 29.336C18.208 31.46 18.388 31.532 20.584 31.532V32C15.868 32 15.652 31.928 14.212 29.336C11.656 24.62 9.82 21.02 9.388 19.868H5.212V29.66C5.212 30.812 5.608 31.352 6.328 31.352V32H1.684V31.352C2.404 31.352 2.764 30.812 2.764 29.66V9.176C2.764 8.06 2.404 7.52 1.684 7.52V6.836ZM5.212 19.256H9.532C12.556 19.256 14.572 17.456 14.572 13.424C14.572 9.752 12.232 7.34 8.776 7.34C7.696 7.34 6.292 7.304 5.212 7.304V19.256Z" fill="white"/>
+<path d="M23.0224 15.4882V13.3282H20.8384V2.24019H23.0224V0.0561943H29.7904V2.24019H31.9984V6.80019H29.5504V2.48019H23.2624V13.0882H29.5504V11.1442H27.3904V8.96019H25.1824V6.58419H27.6304V8.7202H31.9984V13.3282H29.7904V15.4882H23.0224Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="rtk-clip">
+<rect width="32" height="32" rx="2" fill="white"/>
+</clipPath>
+</defs>
+</svg>
