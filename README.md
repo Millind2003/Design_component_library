@@ -56,6 +56,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | **Crosswalk (legal + tech consultancy)** | `/crosswalk` | Stripe-mask Page Reveal, Sticky Blueprint Hero (22-piece machine assembly), Scroll-scrubbed Char/Word Reveals, 300vh Pinned Quote with Staircase Stripe Wipes, Rotating Value Graphics, Alternating Services Grid, Team Grid + Slide-in Profile Cards, 600vw Horizontal Story Slider, Scanning-mask Machine Drawing, Full-height Contact Footer, Cookie Banner |
 | **Leome & Partners (law firm)** | `/leome` | Preloader + Staggered Hero Entrance, Sticky Hero with Scroll-Scale, Full-screen Parallax Panels, Clip-path Fullscreen Nav + Char-roll Links, Staggered Expertise Tiles with Hover Reveal, Cursor-follow Bubble over Insight Cards, Fit-to-width Footer Wordmark |
 | **CURA Climate (cement decarbonization)** | `/cura` | Preloader (4-layer wordmark drop + rolling % counter), Timed Hero Entrance (orange panel rise, h1 line stagger, nav drop), Bracket-corner Buttons, Vertical Rail Grid (difference blend), Sticky Statement Swap (word-masked scrub), 250vh Pinned Video Scrub (scale .4→1.3 + darken + copy fade) over a Giant Marquee, Fade Feature Slider with Rising Headline + Bar Pagination, Partner Cards with Hover Photo/Logo Swap, Plus-mark Divider, Alternating 1fr/.65fr Press Rows with Parallax Images, Rock-flanked CTA Panel, Footer with Staggered 4-layer Wordmark |
+| **Wispr Flow (Voice-to-Text AI)** | `/wisprflow` (`?tab=dictation\|notetaker\|business\|pricing\|lab`) | Warm `#FFFFEB` Lumen Canvas + `EB Garamond` / `Figtree` / `JetBrains Mono`, Floating Pill `WisprHeader` (`Dictation \| Notetaker` Segmented Switcher + `WavyButton` Char-Wave Hover Ripple), Interactive `HeroSpeechRibbon` Curved SVG `<textPath>` Transformation, Scroll-Scrubbed `ScrollCornerSection` (`0→80px` Radius Morph), `4x Faster` Split Comparison (`45` vs. `220 wpm`), Interactive `HowItWorksStage`, Sticky `FeatureShowcase` (Languages, Live Dictionary Adder, Voice Snippets, Tone Rewriter), Privacy Seals & `Canto-2` Benchmarks, 3D Cylindrical `TestimonialsDeck`, Split `#034F46` / `#E4E4D0` FAQ Panel, Runner CTA + Giant `Flow` Wordmark Footer, and Full `Notetaker`, `Business`, `Pricing` (Monthly/Annual Toggle + Matrix), & `Lab` Sub-views |
 
 ---
 
@@ -78,6 +79,7 @@ D:\Design_component_library/
 │   │   ├── sculpt/             # Sculpt conference page
 │   │   ├── shreeya/            # Shreeya Desai Editorial Portfolio & Case Studies
 │   │   ├── webex/              # Webex Unified App & Meetings
+│   │   ├── wisprflow/          # Wispr Flow Voice-to-Text AI & Sub-views
 │   │   ├── zoom/               # Zoom Workplace & CTA suite
 │   │   ├── globals.css         # OKLCH color tokens, typography & animations
 │   │   ├── layout.tsx          # Root font definitions & styling
@@ -105,7 +107,8 @@ D:\Design_component_library/
 │   │   │       ├── noon/
 │   │   │       ├── pallet/
 │   │   │       ├── planhat/
-│   │   │       └── sculpt/
+│   │   │       ├── sculpt/
+│   │   │       └── wispr-flow/ # Wispr Flow Voice AI, Curved Ribbon & 3D Testimonials suite
 │   │   └── ui/                 # Base UI primitives (button, etc.)
 │   └── lib/
 │       └── utils.ts            # 'cn' class merging helper
@@ -151,6 +154,7 @@ in one app without colliding:
 | `gn-` | Gahan Rao (Aesthetic Portfolio) |
 | `sd-` | Shreeya Desai (Aesthetic Portfolio) |
 | `rg-` | Ritik Goyal (Aesthetic Portfolio) |
+| `wf-` | Wispr Flow (SaaS Product) |
 
 Sculpt also ships its own utility layer (`.sc-container`, `.sc-h1`…`.sc-h3`,
 `.sc-text-*`, `.sc-eyebrow`, `.sc-btn`, `.sc-marquee-y`), so most Sculpt

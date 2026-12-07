@@ -211,6 +211,78 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "WfGaramond";
+  src: url("/sites/wispr-flow/fonts/EBGaramond-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfGaramond";
+  src: url("/sites/wispr-flow/fonts/683b1349ca0a0ddd3d6a7cd3_EBGaramond-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfFigtree";
+  src: url("/sites/wispr-flow/fonts/Figtree-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfFigtree";
+  src: url("/sites/wispr-flow/fonts/Figtree-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfFigtree";
+  src: url("/sites/wispr-flow/fonts/Figtree-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfFigtree";
+  src: url("/sites/wispr-flow/fonts/Figtree-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfFigtree";
+  src: url("/sites/wispr-flow/fonts/Figtree-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfJetBrainsMono";
+  src: url("/sites/wispr-flow/fonts/JetBrainsMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "WfMonaspace";
+  src: url("/sites/wispr-flow/fonts/MonaspaceNeon-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -468,6 +540,18 @@
   --font-rg-body: "RgFigtree", system-ui, -apple-system, sans-serif;
   --font-rg-label: "RgMonoLabel", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-rg-pixel: "RgPixelOperator", ui-monospace, monospace;
+  --color-wf-lumen: var(--wf-lumen);
+  --color-wf-lumen-dark: var(--wf-lumen-dark);
+  --color-wf-vast: var(--wf-vast);
+  --color-wf-fathom: var(--wf-fathom);
+  --color-wf-dawn: var(--wf-dawn);
+  --color-wf-flare: var(--wf-flare);
+  --color-wf-glow: var(--wf-glow);
+  --color-wf-mint: var(--wf-mint);
+  --color-wf-pulse: var(--wf-pulse);
+  --font-wf-display: "WfGaramond", Georgia, serif;
+  --font-wf-sans: "WfFigtree", system-ui, -apple-system, sans-serif;
+  --font-wf-mono: "WfJetBrainsMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -4337,3 +4421,116 @@
     animation: 2.4s ease-in-out infinite rg-sound-hint-bob;
   }
 }
+
+/* ── Wispr Flow Design System & Motion Utilities ─────────────────────────── */
+:root {
+  --wf-lumen: #ffffeb;
+  --wf-lumen-dark: #e4e4d0;
+  --wf-vast: #1a1a1a;
+  --wf-fathom: #034f46;
+  --wf-dawn: #f0d7ff;
+  --wf-flare: #ff6c4c;
+  --wf-glow: #ffa946;
+  --wf-mint: #35e095;
+  --wf-pulse: #7f1c34;
+}
+
+.wf-root {
+  background-color: var(--wf-lumen);
+  color: var(--wf-vast);
+  font-family: "WfFigtree", system-ui, -apple-system, sans-serif;
+}
+
+.font-wf-display {
+  font-family: "WfGaramond", Georgia, serif;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+.font-wf-sans {
+  font-family: "WfFigtree", system-ui, -apple-system, sans-serif;
+}
+
+.font-wf-mono {
+  font-family: "WfJetBrainsMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.font-wf-monaspace {
+  font-family: "WfMonaspace", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes wf-char-ripple {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  30% {
+    transform: translateY(-20%) rotate(-5deg);
+  }
+  65% {
+    transform: translateY(20%) rotate(5deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes wf-wave-pulse {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes wf-badge-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes wf-draw-stroke {
+  from {
+    stroke-dashoffset: 620;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.wf-btn-wave .wf-char {
+  display: inline-block;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wf-btn-wave:hover .wf-char {
+    animation: wf-char-ripple 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--wf-char-i, 0) * 18ms);
+  }
+
+  .wf-wave-bar {
+    transform-origin: center;
+    animation: wf-wave-pulse 1.15s ease-in-out infinite;
+  }
+
+  .wf-underline-draw {
+    stroke-dasharray: 620;
+    stroke-dashoffset: 620;
+    animation: wf-draw-stroke 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wf-btn-wave .wf-char,
+  .wf-wave-bar,
+  .wf-underline-draw {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+
