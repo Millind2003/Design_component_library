@@ -283,6 +283,46 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "OkInter";
+  src: url("/sites/originkit/_fonts/c940764593.woff2") format("woff2");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OkMono";
+  src: url("/sites/originkit/_fonts/2c32b9b3ee.woff2") format("woff2");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OkSwitzer";
+  src: url("/sites/originkit/fonts/Switzer_400-s.p.2-8jtw7dj7qzq.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OkSwitzer";
+  src: url("/sites/originkit/fonts/Switzer_500-s.p.3l_u-a-fiviai.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OkSwitzer";
+  src: url("/sites/originkit/fonts/Switzer_600-s.p.394xklrezc08f.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -552,6 +592,15 @@
   --font-wf-display: "WfGaramond", Georgia, serif;
   --font-wf-sans: "WfFigtree", system-ui, -apple-system, sans-serif;
   --font-wf-mono: "WfJetBrainsMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --color-ok-bg: var(--ok-bg);
+  --color-ok-surface: var(--ok-surface);
+  --color-ok-ink: var(--ok-ink);
+  --color-ok-accent: var(--ok-accent);
+  --color-ok-amber: var(--ok-amber);
+  --color-ok-cream: var(--ok-cream);
+  --font-ok-sans: "OkInter", system-ui, -apple-system, sans-serif;
+  --font-ok-mono: "OkMono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-ok-switzer: "OkSwitzer", system-ui, sans-serif;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -4533,4 +4582,153 @@
     stroke-dashoffset: 0 !important;
   }
 }
+
+/* ── OriginKit Design System & Motion Utilities ──────────────────────────── */
+:root {
+  --ok-bg: #000000;
+  --ok-surface: #1a1a1b;
+  --ok-surface-2: #222425;
+  --ok-g0: #141414;
+  --ok-g1: #1b1b1c;
+  --ok-g2: #232325;
+  --ok-g3: #2d2d30;
+  --ok-g4: #3a3a3e;
+  --ok-line: #2a2a2d;
+  --ok-line-2: #3c3d3e;
+  --ok-ink: #f7f7f7;
+  --ok-ink-2: #b7b7b8;
+  --ok-muted: #8a8a90;
+  --ok-accent: #fd5a1e;
+  --ok-amber: #ffad2f;
+  --ok-cream: #f6efe9;
+}
+
+.ok-root {
+  color-scheme: dark;
+  background-color: var(--ok-bg);
+  color: var(--ok-ink);
+  font-family: "OkInter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.font-ok-sans {
+  font-family: "OkInter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.font-ok-mono {
+  font-family: "OkMono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.font-ok-switzer {
+  font-family: "OkSwitzer", ui-sans-serif, system-ui, sans-serif;
+}
+
+.ok-curtain-bg {
+  background-image:
+    radial-gradient(60% 45% at 50% 0%, rgba(255, 173, 47, 0.24), transparent 72%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(253, 90, 30, 0.14) 0px,
+      rgba(168, 42, 8, 0.36) 28px,
+      rgba(18, 6, 3, 0.72) 56px,
+      rgba(253, 90, 30, 0.22) 86px
+    );
+}
+
+.ok-bwt-mark {
+  background: linear-gradient(180deg, #ffe29f 0%, #ffa238 42%, #e65115 86%, #7d2509 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 42px rgba(253, 90, 30, 0.28));
+}
+
+.ok-node-pill {
+  border: 1px solid transparent;
+  background:
+    radial-gradient(130% 120% at 50% -10%, #1f1d21 0%, #121114 48%, #0b0b0c 100%) padding-box,
+    linear-gradient(
+      170deg,
+      rgba(255, 255, 255, 0.42),
+      rgba(255, 255, 255, 0.08) 34%,
+      rgba(255, 255, 255, 0.03) 64%,
+      rgba(255, 255, 255, 0.2)
+    ) border-box;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 18px 36px -18px #000000;
+}
+
+@keyframes ok-marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes ok-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ok-signal-pulse {
+  0% {
+    stroke-dashoffset: 32;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -120;
+    opacity: 0;
+  }
+}
+
+@keyframes ok-dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ok-marquee-l {
+    animation: ok-marquee-left 48s linear infinite;
+  }
+  .ok-marquee-r {
+    animation: ok-marquee-right 54s linear infinite;
+  }
+  .ok-marquee-row:hover .ok-marquee-l,
+  .ok-marquee-row:hover .ok-marquee-r {
+    animation-play-state: paused;
+  }
+  .ok-signal-dash {
+    stroke-dasharray: 28 140;
+    animation: ok-signal-pulse 1.15s cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+  }
+  .ok-dialog-in {
+    animation: ok-dialog-in 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ok-marquee-l,
+  .ok-marquee-r,
+  .ok-signal-dash,
+  .ok-dialog-in {
+    animation: none !important;
+  }
+}
+
 
