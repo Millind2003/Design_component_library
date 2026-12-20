@@ -323,6 +323,22 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "VsBeautique";
+  src: url("/sites/venetian-spa/fonts/BeautiqueDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "VsInter";
+  src: url("/sites/venetian-spa/fonts/Inter-V.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -601,6 +617,11 @@
   --font-ok-sans: "OkInter", system-ui, -apple-system, sans-serif;
   --font-ok-mono: "OkMono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-ok-switzer: "OkSwitzer", system-ui, sans-serif;
+  --color-vs-gold: var(--vs-gold);
+  --color-vs-cream: var(--vs-cream);
+  --color-vs-sand: var(--vs-sand);
+  --font-vs-display: "VsBeautique", Georgia, serif;
+  --font-vs-body: "VsInter", system-ui, -apple-system, sans-serif;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -4730,5 +4751,57 @@
     animation: none !important;
   }
 }
+
+/* ── Venetian Nail Spa Design System & Tokens ────────────────────────────── */
+:root {
+  --vs-gold: #b69f64;
+  --vs-gold-light: #d3bc88;
+  --vs-cream: #ece8df;
+  --vs-sand: #cec6b3;
+}
+
+.vs-root {
+  color-scheme: light;
+  background-color: var(--vs-cream);
+  color: var(--vs-gold);
+  font-family: "VsInter", system-ui, -apple-system, sans-serif;
+}
+
+.font-vs-display {
+  font-family: "VsBeautique", Georgia, "Times New Roman", serif;
+}
+
+.font-vs-body {
+  font-family: "VsInter", system-ui, -apple-system, sans-serif;
+}
+
+.vs-arch-top {
+  border-radius: 450px 450px 0 0;
+}
+
+.vs-pill-gold {
+  border: 1px solid #b69f64;
+  color: #b69f64;
+  background: transparent;
+  transition: background-color 0.6s ease, color 0.6s ease, border-color 0.6s ease;
+}
+
+.vs-pill-gold:hover {
+  background-color: #b69f64;
+  color: #ffffff;
+}
+
+.vs-pill-white {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  background: transparent;
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+.vs-pill-white:hover {
+  background-color: #ffffff;
+  color: #b69f64;
+}
+
 
 

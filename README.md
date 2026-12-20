@@ -58,6 +58,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | **CURA Climate (cement decarbonization)** | `/cura` | Preloader (4-layer wordmark drop + rolling % counter), Timed Hero Entrance (orange panel rise, h1 line stagger, nav drop), Bracket-corner Buttons, Vertical Rail Grid (difference blend), Sticky Statement Swap (word-masked scrub), 250vh Pinned Video Scrub (scale .4→1.3 + darken + copy fade) over a Giant Marquee, Fade Feature Slider with Rising Headline + Bar Pagination, Partner Cards with Hover Photo/Logo Swap, Plus-mark Divider, Alternating 1fr/.65fr Press Rows with Parallax Images, Rock-flanked CTA Panel, Footer with Staggered 4-layer Wordmark |
 | **Wispr Flow (Voice-to-Text AI)** | `/wisprflow` (`?tab=dictation\|notetaker\|business\|pricing\|lab`) | Warm `#FFFFEB` Lumen Canvas + `EB Garamond` / `Figtree` / `JetBrains Mono`, Floating Pill `WisprHeader` (`Dictation \| Notetaker` Segmented Switcher + `WavyButton` Char-Wave Hover Ripple), Interactive `HeroSpeechRibbon` Curved SVG `<textPath>` Transformation, Scroll-Scrubbed `ScrollCornerSection` (`0→80px` Radius Morph), `4x Faster` Split Comparison (`45` vs. `220 wpm`), Interactive `HowItWorksStage`, Sticky `FeatureShowcase` (Languages, Live Dictionary Adder, Voice Snippets, Tone Rewriter), Privacy Seals & `Canto-2` Benchmarks, 3D Cylindrical `TestimonialsDeck`, Split `#034F46` / `#E4E4D0` FAQ Panel, Runner CTA + Giant `Flow` Wordmark Footer, and Full `Notetaker`, `Business`, `Pricing` (Monthly/Annual Toggle + Matrix), & `Lab` Sub-views |
 | **OriginKit (AI Site Builder)** | `/originkit` | Dark `#000` Canvas + Fiery Silk-Curtain Glow + `Inter` / `JetBrains Mono` / `Switzer`, Interactive macOS `AppWorkbench` (`Layers`, `Canvas` 6-frame Builder + Add Frame, `Data` 3-table Spreadsheet w/ Filter, `Analytics` Telemetry w/ Chart, Country Breakdown & Traffic AI Prompts, + Live Claude Chat Composer), Metallic-Amber `Built with OriginKit` 3-Row Showcase Marquee, Interactive 11-Node `CreativeEngineSection` Hub-and-Spoke Signal Circuit + Web Audio Chime, Scroll-Scrubbed `GoalRevealSection`, Perforated Cream `BottomTicketCtaSection`, & Invite-Only Beta `InviteModal` (`OK-XXXX-XXXX`) |
+| **Venetian Nail Spa (Luxury Salon & Head Spa)** | `/venetianspa` (`?page=home\|about\|services\|headspa\|location\|gift-card\|policy`) | Warm Cream `#ECE8DF` + Venetian Gold `#B69F64` + Sand `#CEC6B3` Palette & `Beautique Display` / `Inter-V`, Transparent-to-Cream `VenetianHeader` + Mobile Gradient Drawer, Full-Bleed `hero.mov` Hero w/ Arched Crown Transition, Canal-Faded `ArchedPhilosophySection`, Interactive `SensoryCarouselSection`, Pinned `EveryDetailPinnedSection`, `@VENETIANSPA.CA` Instagram Reel Strip + Lightbox Modal, Arched `PinnedReviewsSection`, Rounded Gold `VenetianFooter`, `BookingModal`, & Complete `About`, `Services & Drinks` (10-Item FAQ Accordion), `Headspa`, `Location`, `Gift Card`, & `Policy` Sub-views |
 
 ---
 
@@ -81,6 +82,7 @@ D:\Design_component_library/
 │   │   ├── ritik/              # Ritik Goyal AI-Native B2B Portfolio & Case Studies
 │   │   ├── sculpt/             # Sculpt conference page
 │   │   ├── shreeya/            # Shreeya Desai Editorial Portfolio & Case Studies
+│   │   ├── venetianspa/        # Venetian Nail Spa & Head Spa Suite
 │   │   ├── webex/              # Webex Unified App & Meetings
 │   │   ├── wisprflow/          # Wispr Flow Voice-to-Text AI & Sub-views
 │   │   ├── zoom/               # Zoom Workplace & CTA suite
@@ -112,6 +114,7 @@ D:\Design_component_library/
 │   │   │       ├── pallet/
 │   │   │       ├── planhat/
 │   │   │       ├── sculpt/
+│   │   │       ├── venetian-spa/ # Venetian Nail Spa, Arched Editorial, Headspa & Booking suite
 │   │   │       └── wispr-flow/ # Wispr Flow Voice AI, Curved Ribbon & 3D Testimonials suite
 │   │   └── ui/                 # Base UI primitives (button, etc.)
 │   └── lib/
@@ -160,6 +163,7 @@ in one app without colliding:
 | `rg-` | Ritik Goyal (Aesthetic Portfolio) |
 | `wf-` | Wispr Flow (SaaS Product) |
 | `ok-` | OriginKit (SaaS Product) |
+| `vs-` | Venetian Nail Spa (SaaS Product Showcase) |
 
 Sculpt also ships its own utility layer (`.sc-container`, `.sc-h1`…`.sc-h3`,
 `.sc-text-*`, `.sc-eyebrow`, `.sc-btn`, `.sc-marquee-y`), so most Sculpt
